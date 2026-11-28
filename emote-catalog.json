@@ -1,0 +1,7692 @@
+{
+  "format": 1,
+  "emotes": [
+    {
+      "values": [
+        "Dance Moves",
+        false,
+        "DanceMoves",
+        6.8,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "DanceMoves.wav",
+        6.745,
+        0.7
+      ],
+      "rarity": 1,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Electro Shuffle",
+        false,
+        "ElectroShuffle",
+        8.4333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "ElectroShuffle.wav",
+        7.605833,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Aerobic",
+        false,
+        "Emote_AerobicChamp",
+        6.3,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_AerobicChamp.wav",
+        12.643266,
+        0.7
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Best Mates",
+        true,
+        "Emote_BandOfTheFort",
+        0.5333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_BandOfTheFort.wav",
+        8.933878,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Bendy",
+        true,
+        "Emote_Bendy",
+        9.1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Bendy.wav",
+        9.16898,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Blow Kiss",
+        true,
+        "Emote_BlowKiss",
+        2.6,
+        null,
+        0.0,
+        0.0,
+        0.874694,
+        "Emote_BlowKiss.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Come To Me",
+        true,
+        "Emote_Bring_It_On",
+        4.4333,
+        null,
+        0.0,
+        0.0,
+        4.46301,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Calculated",
+        true,
+        "Emote_Calculated",
+        3.5,
+        null,
+        0.0,
+        0.0,
+        3.510503,
+        "Emote_Calculated.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Capoeira",
+        false,
+        "Emote_Capoeira",
+        4.8333,
+        null,
+        0.0,
+        0.0,
+        4.810204,
+        "Emote_Capoeira.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Celebration",
+        true,
+        "Emote_Celebration_Loop",
+        2.9333,
+        null,
+        0.0,
+        0.0,
+        3.157914,
+        "Emote_Celebration.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Flapper",
+        false,
+        "Emote_Charleston",
+        1.8333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Charleston.wav",
+        7.418776,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Chicken",
+        true,
+        "Emote_Chicken",
+        3.6333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Chicken.wav",
+        3.709388,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Chug",
+        true,
+        "Emote_Chug",
+        1.2,
+        null,
+        0.0,
+        0.0,
+        1.31201,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Confused",
+        true,
+        "Emote_Confused",
+        6.9667,
+        null,
+        0.0,
+        0.0,
+        6.86305,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Cry",
+        true,
+        "Emote_Cry",
+        8.9667,
+        null,
+        0.0,
+        0.0,
+        7.833991,
+        "Emote_Cry.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Dab",
+        true,
+        "Emote_Dab",
+        1.8667,
+        null,
+        0.0,
+        0.0,
+        1.74807,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Break Dance",
+        false,
+        "Emote_Dance_Breakdance",
+        8.5667,
+        null,
+        0.0,
+        0.0,
+        7.311338,
+        "Emote_Dance_Breakdance.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Disco Fever",
+        false,
+        "Emote_Dance_Disco_T3",
+        8.8,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Dance_Disco_T3.wav",
+        8.568163,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Take The L",
+        false,
+        "Emote_Dance_Loser",
+        0.8,
+        "Emote_Dance_Loser_CT",
+        0.8,
+        0.820102,
+        0.0,
+        "Emote_Dance_Loser.wav",
+        12.669388,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Boneless",
+        false,
+        "Emote_Dance_NoBones",
+        3.2,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Dance_NoBones.wav",
+        15.386123,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Pump",
+        false,
+        "Emote_Dance_Pump",
+        3.5333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Dance_Pump.wav",
+        13.897142,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Ride The Pony",
+        false,
+        "Emote_Dance_RideThePony",
+        2.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Dance_RideThePony.wav",
+        1.79047619,
+        0.7,
+        null,
+        null,
+        true,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Hype",
+        false,
+        "Emote_Dance_Shoot",
+        3.5333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Dance_Shoot.wav",
+        13.479183,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Swipe It",
+        false,
+        "Emote_Dance_SwipeIt",
+        3.4667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Dance_SwipeIt.wav",
+        13.270205,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Worm",
+        false,
+        "Emote_Dance_Worm",
+        4.1667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Dance_Worm.wav",
+        6.91047619,
+        0.7,
+        null,
+        null,
+        true,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Disco Fever 2",
+        false,
+        "Emote_DG_Disco",
+        7.3667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_DG_Disco.wav",
+        7.386848,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Dust Off Hands",
+        true,
+        "Emote_DustingOffHands",
+        3.2667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_DustingOffHands.wav",
+        3.385,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Dust Off Shoulders",
+        true,
+        "Emote_DustOffShoulders",
+        3.7333,
+        null,
+        0.0,
+        0.0,
+        20.869593,
+        "Emote_DustOffShoulders.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Eastern Bloc",
+        false,
+        "Emote_EasternBloc_Start",
+        2.9667,
+        "Emote_EasternBloc",
+        11.6333,
+        0.0,
+        0.0,
+        "Emote_EasternBloc.wav",
+        14.367347,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Facepalm",
+        true,
+        "Emote_Facepalm",
+        5.3,
+        null,
+        0.0,
+        0.0,
+        2.276395,
+        "Emote_Facepalm.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Dream Feet",
+        false,
+        "Emote_FancyFeet",
+        4.2333,
+        "Emote_FancyFeet_CT",
+        4.2333,
+        0.0,
+        0.0,
+        "Emote_FancyFeet.wav",
+        16.875101,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "On the Hook",
+        true,
+        "Emote_Fishing",
+        7.2667,
+        null,
+        0.0,
+        0.0,
+        3.987869,
+        "Emote_Fishing.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Flex",
+        true,
+        "Emote_Flex",
+        8.1,
+        null,
+        0.0,
+        0.0,
+        8.939683,
+        "Emote_Flex.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Flippin",
+        true,
+        "Emote_FlippnSexy",
+        3.4667,
+        null,
+        0.0,
+        0.0,
+        3.57102,
+        "Emote_FlippnSexy.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Floss",
+        false,
+        "Emote_FlossDance",
+        1.6,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_FlossDance.wav",
+        8.385306,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Finger Guns",
+        true,
+        "Emote_Fonzie_Pistol",
+        3.2,
+        null,
+        0.0,
+        0.0,
+        3.2601,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Fresh",
+        false,
+        "Emote_Fresh",
+        10.1333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Fresh.wav",
+        5.093877,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Golf Clap",
+        true,
+        "Emote_golfclap",
+        3.8,
+        null,
+        0.0,
+        0.0,
+        3.841066,
+        "Emote_golfclap.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Groove Jam",
+        false,
+        "Emote_GrooveJam",
+        9.3333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_GrooveJam.wav",
+        15.15102,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Guitar",
+        false,
+        "Emote_guitar",
+        10.1333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_guitar.wav",
+        10.187755,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Hand Signals",
+        true,
+        "Emote_HandSignals",
+        9.6,
+        null,
+        0.0,
+        0.0,
+        9.543402,
+        "Emote_HandSignals.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Shuffle",
+        false,
+        "Emote_Hillbilly_Shuffle_Intro",
+        0.9667,
+        "Emote_Hillbilly_Shuffle",
+        2.5,
+        1.050204,
+        0.0,
+        "Emote_Hillbilly_Shuffle.wav",
+        7.040363,
+        0.7
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Hip Hop",
+        false,
+        "Emote_Hiphop_01",
+        6.2667,
+        "Emote_Hip_Hop",
+        7.2667,
+        6.290204,
+        0.0,
+        "Emote_Hip_Hop.wav",
+        14.576326,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Hot Stuff",
+        true,
+        "Emote_Hotstuff",
+        3.3667,
+        null,
+        0.0,
+        0.0,
+        2.969637,
+        "Emote_Hotstuff.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Hula Hop",
+        false,
+        "Emote_Hula_Start",
+        2.0333,
+        "Emote_Hula",
+        7.2,
+        2.060204,
+        0.0,
+        "Emote_Hula.wav",
+        14.158367,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Breaking Point",
+        true,
+        "Emote_IBreakYou",
+        3.5667,
+        null,
+        0.0,
+        0.0,
+        3.524243,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "True Love",
+        true,
+        "Emote_IHeartYou",
+        2.5,
+        null,
+        0.0,
+        0.0,
+        2.494149,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Infinite Dab",
+        false,
+        "Emote_InfiniDab_Intro",
+        0.7333,
+        "Emote_InfiniDab_Loop",
+        1.0667,
+        0.80321,
+        0.0,
+        "Emote_InfiniDab.wav",
+        15.490612,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Intensity",
+        false,
+        "Emote_Intensity_Start",
+        5.5,
+        "Emote_Intensity_Loop",
+        5.3333,
+        5.510204,
+        0.0,
+        "Emote_Intensity.wav",
+        35.343674,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Irish Jig",
+        false,
+        "Emote_IrishJig_Start",
+        0.5667,
+        "Emote_IrishJig",
+        6.3667,
+        0.388897,
+        0.0,
+        "Emote_IrishJig.wav",
+        12.094694,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Eagle",
+        false,
+        "Emote_KoreanEagle",
+        4.1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_KoreanEagle.wav",
+        18.665578231,
+        0.7,
+        null,
+        null,
+        true,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "True Heart",
+        false,
+        "Emote_Kpop_02",
+        7.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Kpop.wav",
+        7.706122,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Laugh",
+        false,
+        "Emote_Laugh",
+        9.0667,
+        "Emote_Laugh_CT",
+        9.0667,
+        9.093152,
+        9.133333,
+        "Emote_Laugh.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Living Large",
+        false,
+        "Emote_LivingLarge",
+        16.5333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_LivingLarge.wav",
+        16.587755,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Luchador",
+        true,
+        "Emote_Luchador",
+        6.8,
+        null,
+        0.0,
+        0.0,
+        6.765714,
+        "Emote_Luchador.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Make It Rain",
+        true,
+        "Emote_Make_It_Rain",
+        5.0,
+        null,
+        0.0,
+        0.0,
+        4.606032,
+        "Emote_Make_It_Rain.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Maracas",
+        false,
+        "Emote_Maracas",
+        8.1333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Maracas.wav",
+        8.176327,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Orange Justice",
+        false,
+        "Emote_Mask_Off_Intro",
+        0.5667,
+        "Emote_Mask_Off_Loop",
+        6.5,
+        0.467604,
+        0.0,
+        "Emote_Mask_Off.wav",
+        18.964897,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Not Today",
+        true,
+        "Emote_NotToday",
+        3.6333,
+        null,
+        0.0,
+        0.0,
+        3.4231242,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Pop Lock",
+        false,
+        "Emote_PopLock",
+        8.2333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_PopLock.wav",
+        16.666122,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Star Power",
+        false,
+        "Emote_PopRock",
+        8.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_PopRock.wav",
+        16.039185,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Robot",
+        false,
+        "Emote_RobotDance",
+        9.8333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_RobotDance.wav",
+        19.826939,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Rock",
+        true,
+        "Emote_RockPaperScissor_Rock",
+        3.5,
+        null,
+        0.0,
+        0.0,
+        3.423781,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Paper",
+        true,
+        "Emote_RockPaperScissor_Paper",
+        3.5,
+        null,
+        0.0,
+        0.0,
+        3.423781,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Scissors",
+        true,
+        "Emote_RockPaperScissor_Scissor",
+        3.5,
+        null,
+        0.0,
+        0.0,
+        3.423781,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Salt",
+        true,
+        "Emote_Salt",
+        5.4667,
+        null,
+        0.0,
+        0.0,
+        5.341121,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Salute",
+        true,
+        "Emote_Salute",
+        2.6,
+        null,
+        0.0,
+        0.0,
+        1.943583,
+        "Emote_Salute.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Drive Car",
+        false,
+        "Emote_SmoothDrive",
+        7.8,
+        null,
+        0.0,
+        0.0,
+        20.897959,
+        "Emote_SmoothDrive.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Snap",
+        true,
+        "Emote_Snap",
+        1.8667,
+        null,
+        0.0,
+        0.0,
+        1.880816,
+        "Emote_Snap.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 6,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Stage Bow",
+        true,
+        "Emote_StageBow",
+        4.0,
+        null,
+        0.0,
+        0.0,
+        3.352698,
+        "Emote_StageBow.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Reanimated",
+        false,
+        "Emote_TechnoZombie",
+        4.8333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_TechnoZombie.wav",
+        9.639184,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Thumbs Down",
+        true,
+        "Emote_ThumbsDown",
+        4.9333,
+        null,
+        0.0,
+        0.0,
+        4.96,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Thumbs Up",
+        true,
+        "Emote_ThumbsUp",
+        4.9333,
+        null,
+        0.0,
+        0.0,
+        4.84,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Twist",
+        false,
+        "Emote_Twist",
+        11.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Twist.wav",
+        11.206531,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Warehouse",
+        false,
+        "Emote_WarehouseDance_Start",
+        3.9333,
+        "Emote_WarehouseDance_Loop",
+        8.6667,
+        4.017204,
+        0.0,
+        "Emote_WarehouseDance.wav",
+        31.817142,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Wave",
+        true,
+        "Emote_Wave2",
+        1.8333,
+        null,
+        0.0,
+        0.0,
+        1.8731,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Wiggle",
+        false,
+        "Emote_Wiggle",
+        3.2,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Wiggle.wav",
+        5.198367,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Yeet",
+        true,
+        "Emote_Yeet",
+        1.6667,
+        null,
+        0.0,
+        0.0,
+        1.754286,
+        "Emote_Yeet.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "You're Awesome",
+        false,
+        "Emote_Youre_Awesome",
+        5.6333,
+        null,
+        0.0,
+        0.0,
+        4.90873,
+        "Emote_Youre_Awesome.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Rambunctious",
+        false,
+        "Emote_Zippy_Dance",
+        3.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Zippy_Dance.wav",
+        7.36653,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Boogie Down",
+        false,
+        "BoogieDownIntro",
+        0.7,
+        "BoogieDownLoop",
+        4.4,
+        0.7,
+        0.0,
+        "Emote_BoogieDown.wav",
+        18.351656,
+        0.7,
+        "models/fnemotes/boogie_down/boogie_down_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Heel Click",
+        true,
+        "Emote_HeelClick",
+        1.833333,
+        null,
+        0.0,
+        0.0,
+        9.6,
+        "Emote_HeelClick.wav",
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Respect",
+        true,
+        "Emote_KungFu_Salute",
+        2.4667,
+        null,
+        0.0,
+        0.0,
+        2.4667,
+        null,
+        0.0,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "T-Rex",
+        false,
+        "Emote_TRex",
+        12.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_TRex.wav",
+        12.762,
+        0.7
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Smooth Moves",
+        false,
+        "Emote_Smooth_Moves",
+        9.6,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Smooth_Moves.wav",
+        19.031,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "California Gurls",
+        false,
+        "Emote_Friday13",
+        10.2667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Friday13.wav",
+        15.453,
+        0.7
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Gangnam Style",
+        false,
+        "Emote_Gangnam_Style",
+        7.2667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Gangnam_Style.wav",
+        28.984,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "In Da Party",
+        false,
+        "Emote_InDaGhetto",
+        7.5667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_InDaGhetto.wav",
+        15.191,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Blinding Lights",
+        false,
+        "Emote_BlindingLights",
+        14.0667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_BlindingLights.wav",
+        14.12,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Get Griddy",
+        false,
+        "Griddy",
+        6.0335,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Griddy_r4.wav",
+        6.0335,
+        0.7,
+        "models/fnemotes/griddy/griddy_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "I Like To Move It",
+        false,
+        "Emote_ILikeToMoveIt",
+        7.3333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_ILikeToMoveIt.wav",
+        7.380680272,
+        0.7,
+        null,
+        null,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Macarena",
+        false,
+        "Emote_Macarena",
+        9.3,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Macarena.wav",
+        75.09,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Never Gonna",
+        false,
+        "Emote_NeverGonna",
+        10.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_NeverGonna.wav",
+        33.634,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Ninja Style",
+        false,
+        "Emote_NinjaStyle",
+        7.4667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_NinjaStyle.wav",
+        14.982,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Pump It Up",
+        false,
+        "Emote_PumpkinDance",
+        12.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_PumpkinDance.wav",
+        12.448,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Pump up the Jam",
+        false,
+        "Emote_PumpUpTheJam",
+        7.6333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_PumpUpTheJam.wav",
+        15.322,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Renegade",
+        false,
+        "Emote_Renegade",
+        12.9,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Renegade.wav",
+        25.849,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Rushin' Around",
+        false,
+        "Emote_RushinAround",
+        7.5333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_RushinAround.wav",
+        30.186,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Say So",
+        false,
+        "Emote_SaySo",
+        8.6,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_SaySo.wav",
+        17.255,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Stuck",
+        false,
+        "Emote_Stuck",
+        11.4667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Stuck.wav",
+        22.976,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Toosie Slide",
+        false,
+        "Emote_ToosieSlide",
+        5.8667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_ToosieSlide.wav",
+        35.253,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Air Shredder",
+        false,
+        "Emote_AirShredder",
+        5.3333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_AirShredder.wav",
+        23.446,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Crossbounce",
+        false,
+        "Emote_Crossbounce",
+        7.5,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Crossbounce.wav",
+        15.061,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Distraction Dance",
+        false,
+        "Emote_DistractionDance",
+        5.5,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_DistractionDance.wav",
+        7.381,
+        0.7
+      ],
+      "rarity": 8,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Head Banger",
+        false,
+        "Emote_Headbanger",
+        3.0667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Headbanger.wav",
+        27.312,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Hitchhiker",
+        false,
+        "Emote_HitchHiker",
+        4.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_HitchHiker.wav",
+        16.68,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "It's Go Time!",
+        false,
+        "Emote_ItsGoTime",
+        6.1667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_ItsGoTime.wav",
+        15.4,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Knee Slapper",
+        false,
+        "Emote_KneeSlapper",
+        10.4,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_KneeSlapper.wav",
+        31.204353741,
+        0.7,
+        null,
+        null,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Showstopper",
+        false,
+        "Emote_Showstopper",
+        7.4,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Showstopper.wav",
+        14.773,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Sprinkler",
+        false,
+        "Emote_Sprinkler",
+        3.7333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Sprinkler.wav",
+        22.558,
+        0.7
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Ghostbusters",
+        false,
+        "Emote_Ghostbusters",
+        8.3333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Ghostbusters.wav",
+        33.399,
+        0.7
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Marsh Walk",
+        false,
+        "MarshWalk",
+        10.0334,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "MarshWalk_r4.wav",
+        10.033395833,
+        0.7,
+        "models/fnemotes/marsh_walk/marsh_walk_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Forget me not",
+        false,
+        "Emote_RememberMe_Intro",
+        1.4667,
+        "Emote_RememberMe_Loop",
+        10.0,
+        0.0,
+        0.0,
+        "Emote_RememberMe.wav",
+        39.668027211,
+        0.7,
+        null,
+        null,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Rollie",
+        false,
+        "Emote_Rollie",
+        13.2667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Rollie.wav",
+        42.306,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Scenario",
+        false,
+        "Scenario",
+        8.1001,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Scenario_r4.wav",
+        8.100104167,
+        0.7,
+        "models/fnemotes/scenario/scenario_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "John Cena",
+        false,
+        "Emote_Cena",
+        7.2333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Cena.wav",
+        7.407,
+        0.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Silencer",
+        false,
+        "Emote_Lebron",
+        6.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Lebron.wav",
+        9.053,
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Walky Walk",
+        false,
+        "Emote_Walkywalk_Walk",
+        11.8,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Emote_Walkywalk_Walk.wav",
+        28.853333333,
+        0.7,
+        null,
+        null,
+        true,
+        0.0
+      ],
+      "rarity": 0,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Popular Vibe",
+        false,
+        "PopularVibe",
+        4.8336,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "PopularVibe_r4.wav",
+        4.833604167,
+        0.7,
+        "models/fnemotes/popular_vibe/popular_vibe_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Jabba Switchway",
+        false,
+        "JabbaSwitchway",
+        10.1334,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "JabbaSwitchway_r4.wav",
+        10.133395833,
+        0.7,
+        "models/fnemotes/jabba_switchway/jabba_switchway_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Go Mufasa",
+        false,
+        "GoMufasa",
+        7.5335,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "GoMufasa_r4.wav",
+        7.5335,
+        0.7,
+        "models/fnemotes/go_mufasa/go_mufasa_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Springy",
+        false,
+        "Springy",
+        11.9334,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Springy_r4.wav",
+        11.933395833,
+        0.7,
+        "models/fnemotes/springy/springy_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Shimmer",
+        false,
+        "Shimmer",
+        7.6335,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Shimmer_r4.wav",
+        7.6335,
+        0.7,
+        "models/fnemotes/shimmer/shimmer_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Snoop's Walk",
+        false,
+        "SnoopsWalk",
+        11.0668,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "SnoopsWalk_r4.wav",
+        11.066791667,
+        0.7,
+        "models/fnemotes/snoops_walk/snoops_walk_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Around the World",
+        false,
+        "AroundTheWorld",
+        8.4001,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "AroundTheWorld_r4.wav",
+        8.400104167,
+        0.7,
+        "models/fnemotes/around_the_world/around_the_world_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Starlit",
+        false,
+        "Starlit",
+        12.6001,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Starlit_r4.wav",
+        12.600104167,
+        0.7,
+        "models/fnemotes/starlit/starlit_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Fazbear Band",
+        false,
+        "FazbearBand",
+        11.6668,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "FazbearBand_r4.wav",
+        11.666791667,
+        0.7,
+        "models/fnemotes/fazbear_band/fazbear_band_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 8,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Surfin' Bird",
+        false,
+        "SurfinBird",
+        7.2335,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "SurfinBird_r4.wav",
+        7.2335,
+        0.7,
+        "models/fnemotes/surfin_bird/surfin_bird_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Real Slim Shady",
+        false,
+        "RealSlimShady",
+        9.9001,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "RealSlimShady_r4.wav",
+        9.900104167,
+        0.7,
+        "models/fnemotes/real_slim_shady/real_slim_shady_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lucid Dreams",
+        false,
+        "LucidDreams",
+        12.9668,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "LucidDreams_r4.wav",
+        12.966791667,
+        0.7,
+        "models/fnemotes/lucid_dreams/lucid_dreams_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Empty Out Your Pockets",
+        false,
+        "EmptyOutYourPockets",
+        10.7668,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "EmptyOutYourPockets_r4.wav",
+        10.766791667,
+        0.7,
+        "models/fnemotes/empty_out_your_pockets/empty_out_your_pockets_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Assumptions",
+        false,
+        "Assumptions",
+        0.4,
+        "AssumptionsCycle",
+        2.424999983,
+        0.0,
+        0.0,
+        "Assumptions_r4.wav",
+        9.7,
+        0.7,
+        "models/fnemotes/assumptions/assumptions_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Assumptions_r4_intro.wav",
+        0.266666667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Get Lucky",
+        false,
+        "GetLuckyIntro",
+        17.066668,
+        "GetLuckyIntroCycle",
+        8.266666,
+        0.0,
+        0.0,
+        "GetLuckyIntro_r14.wav",
+        16.533333,
+        0.7,
+        "models/fnemotes/get_lucky/get_lucky_r14_cc9099ba0237.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "GetLuckyIntro_r14_intro.wav",
+        17.066666667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        false
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "get_lucky_role1",
+          "source": "/SparksCosmetics/Emotes/Group/StrideMiceDeep/EID_StrideMiceDeep_Follower1.0",
+          "offset": [
+            -78.74015748031496,
+            23.62204724409449,
+            0.0
+          ],
+          "yaw": -30.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/get_lucky_role1/get_lucky_role1_scene_61f8948b090b.vmdl",
+          "sequence": "GroupGetLuckyRole1",
+          "prop": "models/fnemotes/get_lucky_role1_prop/get_lucky_role1_prop_r14_5f71400b88b1.vmdl",
+          "afterSequence": "GroupGetLuckyRole1Cycle",
+          "introSeconds": 17.066668,
+          "cycleSeconds": 8.266666,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/get_lucky_role1/get_lucky_role1_r14_cc7a8b0b84a6.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/get_lucky_role1/get_lucky_role1_scene_61f8948b090b.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -30.0,
+          "participantModel": "models/fnemotes/get_lucky_role1/get_lucky_role1_participant_61f8948b090b.vmdl",
+          "assetId": "bd19483b4e13a44a0070bc654eb24608"
+        },
+        {
+          "id": "get_lucky_role2",
+          "source": "/SparksCosmetics/Emotes/Group/StrideMiceDeep/EID_StrideMiceDeep_Follower2.0",
+          "offset": [
+            -23.62204724409449,
+            59.05511811023622,
+            0.0
+          ],
+          "yaw": -45.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/get_lucky_role2/get_lucky_role2_scene_98bee8a39635.vmdl",
+          "sequence": "GroupGetLuckyRole2",
+          "prop": "models/fnemotes/get_lucky_role2_prop/get_lucky_role2_prop_r14_3431a1395f21.vmdl",
+          "afterSequence": "GroupGetLuckyRole2Cycle",
+          "introSeconds": 17.06666780444452,
+          "cycleSeconds": 8.266667217777814,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/get_lucky_role2/get_lucky_role2_r14_52846d9c7880.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/get_lucky_role2/get_lucky_role2_scene_98bee8a39635.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -45.0,
+          "participantModel": "models/fnemotes/get_lucky_role2/get_lucky_role2_participant_98bee8a39635.vmdl",
+          "assetId": "67bdd82e37ad66ccc0df6b80dd13ad65"
+        },
+        {
+          "id": "get_lucky_role3",
+          "source": "/SparksCosmetics/Emotes/Group/StrideMiceDeep/EID_StrideMiceDeep_Follower3.0",
+          "offset": [
+            -43.30708661417323,
+            -39.37007874015748,
+            0.0
+          ],
+          "yaw": 40.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/get_lucky_role3/get_lucky_role3_scene_f38460712493.vmdl",
+          "sequence": "GroupGetLuckyRole3",
+          "prop": "models/fnemotes/get_lucky_role3_prop/get_lucky_role3_prop_r14_c46ff0b72d7e.vmdl",
+          "afterSequence": "GroupGetLuckyRole3Cycle",
+          "introSeconds": 17.06666780444452,
+          "cycleSeconds": 8.266667217777814,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/get_lucky_role3/get_lucky_role3_r14_3d69a81dff00.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/get_lucky_role3/get_lucky_role3_scene_f38460712493.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 40.0,
+          "participantModel": "models/fnemotes/get_lucky_role3/get_lucky_role3_participant_f38460712493.vmdl",
+          "assetId": "3ad3948d2b0d439f5f217f780d13da99"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "0e85acae10f7975017f69cd10c3ef0df"
+    },
+    {
+      "values": [
+        "Lil' Octane",
+        false,
+        "LilOctaneIntro",
+        0.4356,
+        "LilOctaneLoop",
+        6.7668,
+        0.0,
+        0.0,
+        "LilOctaneIntro_r4.wav",
+        6.766791667,
+        0.7,
+        "models/fnemotes/lil_octane/lil_octane_r14.vmdl",
+        "models/fnemotes/lil_octane_prop/lil_octane_prop_r14.vmdl",
+        true,
+        -90.0,
+        0.0,
+        "LilOctaneIntro_r4_intro.wav",
+        0.435604167
+      ],
+      "rarity": 8,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Black Beatles",
+        false,
+        "BlackBeatles",
+        13.5001,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "BlackBeatles_r4.wav",
+        13.500104167,
+        0.7,
+        "models/fnemotes/black_beatles/black_beatles_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "black_beatles_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_FreezeFrame_PoseC.0",
+          "offset": [
+            -27.559055118110237,
+            26.771653543307085,
+            -0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/black_beatles_role1/black_beatles_role1_scene_fbbf1efba18f.vmdl",
+          "sequence": "GroupBlackBeatlesRole1",
+          "prop": null,
+          "afterSequence": "GroupBlackBeatlesRole1Cycle",
+          "introSeconds": 0.46666667,
+          "cycleSeconds": 26.30562433,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/black_beatles_role1/black_beatles_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/black_beatles_role1/black_beatles_role1_scene_fbbf1efba18f.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/black_beatles_role1/black_beatles_role1_participant_fbbf1efba18f.vmdl",
+          "assetId": "6775519d5db0280d9df4d900fa60025d"
+        },
+        {
+          "id": "black_beatles_role2",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_FreezeFrame_PoseG.0",
+          "offset": [
+            -59.05511811023622,
+            -28.74015748031496,
+            0.0
+          ],
+          "yaw": 25.950642777037714,
+          "facing": "toward_host",
+          "model": "models/fnemotes/black_beatles_role2/black_beatles_role2_scene_4f11450d460b.vmdl",
+          "sequence": "GroupBlackBeatlesRole2",
+          "prop": null,
+          "afterSequence": "GroupBlackBeatlesRole2Cycle",
+          "introSeconds": 0.46666667,
+          "cycleSeconds": 26.316135329999998,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/black_beatles_role2/black_beatles_role2_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/black_beatles_role2/black_beatles_role2_scene_4f11450d460b.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 25.950642777037714,
+          "participantModel": "models/fnemotes/black_beatles_role2/black_beatles_role2_participant_4f11450d460b.vmdl",
+          "assetId": "4370b5e8fe63f8ca04d49ebfd6aea0c9"
+        },
+        {
+          "id": "black_beatles_role3",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_FreezeFrame_PoseD.0",
+          "offset": [
+            -19.68503937007874,
+            -47.24409448818898,
+            -0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/black_beatles_role3/black_beatles_role3_scene_8a3702922ddb.vmdl",
+          "sequence": "GroupBlackBeatlesRole3",
+          "prop": null,
+          "afterSequence": "GroupBlackBeatlesRole3Cycle",
+          "introSeconds": 0.46666667,
+          "cycleSeconds": 26.305817330000004,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/black_beatles_role3/black_beatles_role3_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/black_beatles_role3/black_beatles_role3_scene_8a3702922ddb.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/black_beatles_role3/black_beatles_role3_participant_8a3702922ddb.vmdl",
+          "assetId": "dbb8e90f362543b1d28e3d8d7f73e240"
+        },
+        {
+          "id": "black_beatles_role4",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_FreezeFrame_PoseE.0",
+          "offset": [
+            -55.118110236220474,
+            61.023622047244096,
+            -0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/black_beatles_role4/black_beatles_role4_scene_b5fae2c71494.vmdl",
+          "sequence": "GroupBlackBeatlesRole4",
+          "prop": null,
+          "afterSequence": "GroupBlackBeatlesRole4Cycle",
+          "introSeconds": 0.46666667,
+          "cycleSeconds": 26.32238783,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/black_beatles_role4/black_beatles_role4_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/black_beatles_role4/black_beatles_role4_scene_b5fae2c71494.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/black_beatles_role4/black_beatles_role4_participant_b5fae2c71494.vmdl",
+          "assetId": "006e42343e83e037e0832e6e37aba048"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "082038489c44e83873a0ad1d8ff062c1"
+    },
+    {
+      "values": [
+        "Caffeinated",
+        false,
+        "Caffeinated",
+        8.1335,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Caffeinated_r4.wav",
+        8.1335,
+        0.7,
+        "models/fnemotes/caffeinated/caffeinated_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Miku Live",
+        false,
+        "MikuLive",
+        8.2335,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "MikuLive_r4.wav",
+        8.2335,
+        0.7,
+        "models/fnemotes/miku_live/miku_live_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Summer",
+        false,
+        "Summer",
+        8.4668,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Summer_r4.wav",
+        8.466791667,
+        0.7,
+        "models/fnemotes/summer/summer_r14.vmdl",
+        "models/fnemotes/summer_prop/summer_prop_r14.vmdl",
+        true,
+        -90.0,
+        0.0,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Bazooka",
+        false,
+        "Bazooka",
+        0.4,
+        "BazookaCycle",
+        11.966666667,
+        0.0,
+        0.0,
+        "Bazooka_r4.wav",
+        11.966666667,
+        0.7,
+        "models/fnemotes/bazooka/bazooka_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Bazooka_r4_intro.wav",
+        0.4
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "bazooka_role1",
+          "model": "models/fnemotes/bazooka_role1/bazooka_role1_scene_3329cdc5b1cc.vmdl",
+          "sequence": "GroupBazookaRole1",
+          "prop": null,
+          "offset": [
+            0.0,
+            39.37007874015748,
+            0.0
+          ],
+          "yaw": -0.0,
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_GoodGravy_Joiner.0",
+          "afterSequence": "GroupBazookaRole1Cycle",
+          "introSeconds": 0.4,
+          "embeddedProps": false,
+          "cycleSeconds": 11.966667,
+          "sourceOffsetUE": {
+            "X": -100.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "formationSource": "original_model_local_slots",
+          "coordinateFrame": "cs2_model",
+          "sourceLeaderYawUE": 90.0,
+          "sourceFollowerYawUE": -90.0,
+          "sourceRotationBehavior": "gameplay_leader_follower_yaw_offsets",
+          "unplacedModel": "models/fnemotes/bazooka_role1/bazooka_role1_r14.vmdl",
+          "formationBaked": true,
+          "leaderFramePolicy": "shared_host_driver",
+          "orientationSource": "shared_scene_bones_v1",
+          "placementSource": "gameplay_role_items",
+          "authoredRelativeYaw": -0.0,
+          "sceneModel": "models/fnemotes/bazooka_role1/bazooka_role1_scene_3329cdc5b1cc.vmdl",
+          "participantModel": "models/fnemotes/bazooka_role1/bazooka_role1_participant_3329cdc5b1cc.vmdl",
+          "assetId": "7d4d762f08a5abebd33b2bc79df8857e"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "2facde192a7b7245cb3c9a1e0da2635c"
+    },
+    {
+      "values": [
+        "Get Schwifty",
+        false,
+        "GetSchwifty",
+        2.3667,
+        "GetSchwiftyCycle",
+        9.0667,
+        0.0,
+        0.0,
+        "GetSchwifty_r4.wav",
+        18.133333333,
+        0.7,
+        "models/fnemotes/get_schwifty/get_schwifty_r14.vmdl",
+        "models/fnemotes/get_schwifty_prop/get_schwifty_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "GetSchwifty_r4_intro.wav",
+        2.366666667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "get_schwifty_role1",
+          "model": "models/fnemotes/get_schwifty_role1/get_schwifty_role1_scene_b4531fe0f8ec.vmdl",
+          "sequence": "GroupGetSchwiftyRole1",
+          "prop": "models/fnemotes/get_schwifty_role1_prop/get_schwifty_role1_prop_r14.vmdl",
+          "offset": [
+            0.0,
+            59.05511811023622,
+            0.0
+          ],
+          "yaw": -50.0,
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_RuckusMiniFollower.0",
+          "afterSequence": "GroupGetSchwiftyRole1Cycle",
+          "introSeconds": 2.3666668,
+          "embeddedProps": true,
+          "cycleSeconds": 9.0666662,
+          "sourceOffsetUE": {
+            "X": -150.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "formationSource": "original_model_local_slots",
+          "coordinateFrame": "cs2_model",
+          "sourceLeaderYawUE": 50.0,
+          "sourceFollowerYawUE": -50.0,
+          "sourceRotationBehavior": "gameplay_leader_follower_yaw_offsets",
+          "unplacedModel": "models/fnemotes/get_schwifty_role1/get_schwifty_role1_r14.vmdl",
+          "formationBaked": true,
+          "leaderFramePolicy": "shared_host_driver",
+          "orientationSource": "shared_scene_bones_v1",
+          "placementSource": "gameplay_role_items",
+          "authoredRelativeYaw": -50.0,
+          "sceneModel": "models/fnemotes/get_schwifty_role1/get_schwifty_role1_scene_b4531fe0f8ec.vmdl",
+          "participantModel": "models/fnemotes/get_schwifty_role1/get_schwifty_role1_participant_b4531fe0f8ec.vmdl",
+          "assetId": "085a6ae403ae3e2cd21f883fca386327"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "fa9c8dd611142e8ce07b50aef1677224"
+    },
+    {
+      "values": [
+        "Scouse Stepper",
+        false,
+        "ScouseStepper",
+        1.0,
+        "ScouseStepperCycle",
+        13.3007,
+        0.0,
+        0.0,
+        "ScouseStepper_r4.wav",
+        26.6,
+        0.7,
+        "models/fnemotes/scouse_stepper/scouse_stepper_r14.vmdl",
+        "models/fnemotes/scouse_stepper_prop/scouse_stepper_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "ScouseStepper_r4_intro.wav",
+        0.7,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Doot Doot (6 7)",
+        false,
+        "DootDoot67",
+        3.5667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "DootDoot67_r4.wav",
+        3.366666667,
+        0.7,
+        "models/fnemotes/doot_doot_67/doot_doot_67_r14.vmdl",
+        "models/fnemotes/doot_doot_67_prop/doot_doot_67_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "FUTW",
+        false,
+        "Futw",
+        0.4,
+        "FutwCycle",
+        13.166666667,
+        0.0,
+        0.0,
+        "Futw_r4.wav",
+        13.166666667,
+        0.7,
+        "models/fnemotes/futw/futw_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Futw_r4_intro.wav",
+        0.3
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "No Money",
+        false,
+        "NoMoney",
+        1.132760798,
+        "NoMoneyCycle",
+        7.666666722,
+        0.0,
+        0.0,
+        "NoMoney_r4.wav",
+        15.333333333,
+        0.7,
+        "models/fnemotes/no_money/no_money_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "NoMoney_r4_intro.wav",
+        1.1
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Largest",
+        false,
+        "TheLargest",
+        0.5,
+        "TheLargestCycle",
+        7.333333333,
+        0.0,
+        0.0,
+        "TheLargest_r4.wav",
+        14.666666667,
+        0.7,
+        "models/fnemotes/the_largest/the_largest_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "TheLargest_r4_intro.wav",
+        0.333333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "TiK ToK",
+        false,
+        "TikTok",
+        0.566666667,
+        "TikTokCycle",
+        7.9,
+        0.0,
+        0.0,
+        "TikTok_r4.wav",
+        31.6,
+        0.7,
+        "models/fnemotes/tik_tok/tik_tok_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "TikTok_r4_intro.wav",
+        0.533333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Shape Up",
+        false,
+        "ShapeUp",
+        0.866666696,
+        "ShapeUpCycle",
+        10.0,
+        0.0,
+        0.0,
+        "ShapeUp_r4.wav",
+        20.0,
+        0.7,
+        "models/fnemotes/shape_up/shape_up_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "ShapeUp_r4_intro.wav",
+        0.866666667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "In The End",
+        false,
+        "InTheEnd",
+        1.6287,
+        "InTheEndCycle",
+        20.5713,
+        0.0,
+        0.0,
+        "InTheEnd_r11.wav",
+        20.566667,
+        0.7,
+        "models/fnemotes/in_the_end/in_the_end_r14.vmdl",
+        "models/fnemotes/in_the_end_prop/in_the_end_prop_r14.vmdl",
+        false,
+        -90.0,
+        true,
+        "InTheEnd_r11_intro.wav",
+        1.633333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "in_the_end_role1",
+          "model": "models/fnemotes/in_the_end_role1/in_the_end_role1_scene_bae0d001b7f9.vmdl",
+          "sequence": "GroupInTheEndRole1",
+          "prop": "models/fnemotes/in_the_end_role1_prop/in_the_end_role1_prop_r14.vmdl",
+          "offset": [
+            -78.74015748031496,
+            78.74015748031496,
+            0.0
+          ],
+          "yaw": -30.0,
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Omega_Drums.0",
+          "afterSequence": "GroupInTheEndRole1Cycle",
+          "introSeconds": 1.6333333,
+          "embeddedProps": true,
+          "cycleSeconds": 20.5666667,
+          "sourceOffsetUE": {
+            "X": -200.0,
+            "Y": -200.0,
+            "Z": 0.0
+          },
+          "formationSource": "original_model_local_slots",
+          "coordinateFrame": "cs2_model",
+          "sourceLeaderYawUE": 0.0,
+          "sourceFollowerYawUE": 30.0,
+          "sourceRotationBehavior": "EGroupMontagePreviewFollowerRotationBehavior::UseActorComponentSpawnRotation",
+          "unplacedModel": "models/fnemotes/in_the_end_role1/in_the_end_role1_r14.vmdl",
+          "formationBaked": true,
+          "leaderFramePolicy": "shared_host_driver",
+          "orientationSource": "shared_scene_bones_v1",
+          "placementSource": "explicit_preview_formation",
+          "authoredRelativeYaw": -30.0,
+          "sceneModel": "models/fnemotes/in_the_end_role1/in_the_end_role1_scene_bae0d001b7f9.vmdl",
+          "participantModel": "models/fnemotes/in_the_end_role1/in_the_end_role1_participant_bae0d001b7f9.vmdl",
+          "assetId": "e7a3679756ed5f85f94cc83f38709144"
+        },
+        {
+          "id": "in_the_end_role2",
+          "model": "models/fnemotes/in_the_end_role2/in_the_end_role2_scene_1556e361fd2f.vmdl",
+          "sequence": "GroupInTheEndRole2",
+          "prop": "models/fnemotes/in_the_end_role2_prop/in_the_end_role2_prop_r14.vmdl",
+          "offset": [
+            -19.68503937007874,
+            98.4251968503937,
+            0.0
+          ],
+          "yaw": -50.0,
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Omega_BassGuitar.0",
+          "afterSequence": "GroupInTheEndRole2Cycle",
+          "introSeconds": 1.6333333,
+          "embeddedProps": true,
+          "cycleSeconds": 20.5666667,
+          "sourceOffsetUE": {
+            "X": -50.0,
+            "Y": -250.0,
+            "Z": 0.0
+          },
+          "formationSource": "original_model_local_slots",
+          "coordinateFrame": "cs2_model",
+          "sourceLeaderYawUE": 0.0,
+          "sourceFollowerYawUE": 50.0,
+          "sourceRotationBehavior": "EGroupMontagePreviewFollowerRotationBehavior::UseActorComponentSpawnRotation",
+          "unplacedModel": "models/fnemotes/in_the_end_role2/in_the_end_role2_r14.vmdl",
+          "formationBaked": true,
+          "leaderFramePolicy": "shared_host_driver",
+          "orientationSource": "shared_scene_bones_v1",
+          "placementSource": "explicit_preview_formation",
+          "authoredRelativeYaw": -50.0,
+          "sceneModel": "models/fnemotes/in_the_end_role2/in_the_end_role2_scene_1556e361fd2f.vmdl",
+          "participantModel": "models/fnemotes/in_the_end_role2/in_the_end_role2_participant_1556e361fd2f.vmdl",
+          "assetId": "7444786ca92e4df9d628041fcbe041d3"
+        },
+        {
+          "id": "in_the_end_role3",
+          "model": "models/fnemotes/in_the_end_role3/in_the_end_role3_scene_6ce0fed47b11.vmdl",
+          "sequence": "GroupInTheEndRole3",
+          "prop": "models/fnemotes/in_the_end_role3_prop/in_the_end_role3_prop_r14.vmdl",
+          "offset": [
+            -39.37007874015748,
+            23.62204724409449,
+            0.0
+          ],
+          "yaw": 20.0,
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Omega_Rhythm.0",
+          "afterSequence": "GroupInTheEndRole3Cycle",
+          "introSeconds": 1.6333333,
+          "embeddedProps": true,
+          "cycleSeconds": 20.5666667,
+          "sourceOffsetUE": {
+            "X": -100.0,
+            "Y": -60.0,
+            "Z": 0.0
+          },
+          "formationSource": "original_model_local_slots",
+          "coordinateFrame": "cs2_model",
+          "sourceLeaderYawUE": 0.0,
+          "sourceFollowerYawUE": -20.0,
+          "sourceRotationBehavior": "EGroupMontagePreviewFollowerRotationBehavior::UseActorComponentSpawnRotation",
+          "unplacedModel": "models/fnemotes/in_the_end_role3/in_the_end_role3_r14.vmdl",
+          "formationBaked": true,
+          "leaderFramePolicy": "shared_host_driver",
+          "orientationSource": "shared_scene_bones_v1",
+          "placementSource": "explicit_preview_formation",
+          "authoredRelativeYaw": 20.0,
+          "sceneModel": "models/fnemotes/in_the_end_role3/in_the_end_role3_scene_6ce0fed47b11.vmdl",
+          "participantModel": "models/fnemotes/in_the_end_role3/in_the_end_role3_participant_6ce0fed47b11.vmdl",
+          "assetId": "a3d55a3ba77ec8c926cb34f94ab6a6a6"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "22aeca760769bb448a1b6b89485aa486"
+    },
+    {
+      "values": [
+        "Let's Get It Started",
+        false,
+        "LetsGetItStarted",
+        0.633333302,
+        "LetsGetItStartedCycle",
+        9.133375042,
+        0.0,
+        0.0,
+        "LetsGetItStarted_r4.wav",
+        27.400125,
+        0.7,
+        "models/fnemotes/lets_get_it_started/lets_get_it_started_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "LetsGetItStarted_r4_intro.wav",
+        0.633333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Smitten",
+        false,
+        "Smitten",
+        0.533333351,
+        "SmittenCycle",
+        6.3,
+        0.0,
+        0.0,
+        "Smitten_r4.wav",
+        12.6,
+        0.7,
+        "models/fnemotes/smitten/smitten_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Smitten_r4_intro.wav",
+        0.566625
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Rap Monster",
+        false,
+        "RapMonster",
+        1.4667,
+        "RapMonsterCycle",
+        23.1333,
+        0.0,
+        0.0,
+        "RapMonster_r4.wav",
+        23.133375,
+        0.7,
+        "models/fnemotes/rap_monster/rap_monster_r14.vmdl",
+        "models/fnemotes/rap_monster_prop/rap_monster_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "RapMonster_r4_intro.wav",
+        23.866666667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Deep Explorer",
+        false,
+        "DeepExplorer",
+        0.435927743,
+        "DeepExplorerCycle",
+        12.796666468,
+        0.0,
+        0.0,
+        "DeepExplorer_r4.wav",
+        12.796666667,
+        0.7,
+        "models/fnemotes/deep_explorer/deep_explorer_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "DeepExplorer_r4_intro.wav",
+        0.437
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Shimmy Wiggle",
+        false,
+        "ShimmyWiggle",
+        4.042350065,
+        "ShimmyWiggleCycle",
+        3.609020868,
+        0.0,
+        0.0,
+        "ShimmyWiggle_r4.wav",
+        7.218041667,
+        0.7,
+        "models/fnemotes/shimmy_wiggle/shimmy_wiggle_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "ShimmyWiggle_r4_intro.wav",
+        2.513541667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Rebellious",
+        false,
+        "Rebellious",
+        0.9,
+        "RebelliousCycle",
+        9.6,
+        0.0,
+        0.0,
+        "Rebellious_r4.wav",
+        9.6,
+        0.7,
+        "models/fnemotes/rebellious/rebellious_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Rebellious_r4_intro.wav",
+        0.9
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Reaper's Showtime",
+        false,
+        "ReapersShowtime",
+        0.6,
+        "ReapersShowtimeCycle",
+        9.2333,
+        0.0,
+        0.0,
+        "ReapersShowtime_r6.wav",
+        18.466687,
+        0.7,
+        "models/fnemotes/reapers_showtime/reapers_showtime_r14.vmdl",
+        "models/fnemotes/reapers_showtime_prop/reapers_showtime_prop_r14.vmdl",
+        false,
+        -90.0,
+        true,
+        "ReapersShowtime_r6_intro.wav",
+        0.6,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Social Climber",
+        false,
+        "SocialClimber",
+        0.633333291,
+        "SocialClimberCycle",
+        7.39998446,
+        0.0,
+        0.0,
+        "SocialClimber_r4.wav",
+        29.5999375,
+        0.7,
+        "models/fnemotes/social_climber/social_climber_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "SocialClimber_r4_intro.wav",
+        0.633333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Squabble",
+        false,
+        "TheSquabble",
+        0.588269225,
+        "TheSquabbleCycle",
+        4.705885494,
+        0.0,
+        0.0,
+        "TheSquabble_r4.wav",
+        9.411770833,
+        0.7,
+        "models/fnemotes/the_squabble/the_squabble_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "TheSquabble_r4_intro.wav",
+        0.588270833
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Bring it around",
+        false,
+        "BringItAround",
+        2.833329398,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "BringItAround_r4.wav",
+        45.333270833,
+        0.7,
+        "models/fnemotes/bring_it_around/bring_it_around_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Build Up",
+        false,
+        "BuildUp",
+        2.2,
+        "BuildUpCycle",
+        9.316666585,
+        0.0,
+        0.0,
+        "BuildUp_r4.wav",
+        18.633333333,
+        0.7,
+        "models/fnemotes/build_up/build_up_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "BuildUp_r4_intro.wav",
+        2.2066875
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Chicken Wing It",
+        false,
+        "ChickenWingItIntro",
+        3.483333292,
+        "ChickenWingItLoop",
+        6.966666667,
+        0.0,
+        0.0,
+        "ChickenWingItIntro_r4.wav",
+        13.933333333,
+        0.7,
+        "models/fnemotes/chicken_wing_it/chicken_wing_it_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "ChickenWingItIntro_r4_intro.wav",
+        3.408333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Socks",
+        false,
+        "Socks",
+        1.799631795,
+        "SocksCycle",
+        7.400041779,
+        0.0,
+        0.0,
+        "Socks_r4.wav",
+        7.400041667,
+        0.7,
+        "models/fnemotes/socks/socks_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Socks_r4_intro.wav",
+        1.9151875
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Sweet Step",
+        false,
+        "SweetStep",
+        0.466666542,
+        "SweetStepCycle",
+        12.1,
+        0.0,
+        0.0,
+        "SweetStep_r4.wav",
+        24.2,
+        0.7,
+        "models/fnemotes/sweet_step/sweet_step_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "SweetStep_r4_intro.wav",
+        0.3
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Beautiful Things",
+        false,
+        "BeautifulThings",
+        1.700016887,
+        "BeautifulThingsCycle",
+        6.866666667,
+        0.0,
+        0.0,
+        "BeautifulThings_r4.wav",
+        13.733333333,
+        0.7,
+        "models/fnemotes/beautiful_things/beautiful_things_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "BeautifulThings_r4_intro.wav",
+        1.7
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Havana",
+        false,
+        "Havana",
+        0.6,
+        "HavanaCycle",
+        9.330927225,
+        0.0,
+        0.0,
+        "Havana_r4.wav",
+        18.661854167,
+        0.7,
+        "models/fnemotes/havana/havana_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "Havana_r4_intro.wav",
+        1.678854167
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Big Dawgs",
+        false,
+        "BigDawgs",
+        5.333333511,
+        "BigDawgsCycle",
+        5.333333333,
+        0.0,
+        0.0,
+        "BigDawgs_r4.wav",
+        10.666666667,
+        0.7,
+        "models/fnemotes/big_dawgs/big_dawgs_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "BigDawgs_r4_intro.wav",
+        5.333333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "TV Off",
+        false,
+        "TvOff",
+        0.7333,
+        "TvOffCycle",
+        9.5333,
+        0.0,
+        0.0,
+        "TvOff_r4.wav",
+        19.066666667,
+        0.7,
+        "models/fnemotes/tv_off/tv_off_r14.vmdl",
+        "models/fnemotes/tv_off_prop/tv_off_prop_r14.vmdl",
+        true,
+        -90.0,
+        true,
+        "TvOff_r4_intro.wav",
+        0.733333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Supercar",
+        false,
+        "LilSupercar",
+        0.8,
+        "LilSupercarCycle",
+        11.9667,
+        0.0,
+        0.0,
+        "LilSupercar_r6.wav",
+        23.933292,
+        0.7,
+        "models/fnemotes/lil_supercar/lil_supercar_r14.vmdl",
+        "models/fnemotes/lil_supercar_prop/lil_supercar_prop_r14.vmdl",
+        true,
+        -90.0,
+        true,
+        "LilSupercar_r6_intro.wav",
+        0.8,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": true,
+      "roles": [],
+      "variants": [
+        "models/fnemotes/lil_supercar/lil_supercar_join1_r14.vmdl",
+        "models/fnemotes/lil_supercar/lil_supercar_join2_r14.vmdl",
+        "models/fnemotes/lil_supercar/lil_supercar_join3_r14.vmdl"
+      ],
+      "groupMethod": "vehicle_variants",
+      "groupId": "ae76ada0fe25b49f12f29d7688e4a676"
+    },
+    {
+      "values": [
+        "Scootin' Circles",
+        false,
+        "ScootinCircles",
+        0.7146,
+        "ScootinCirclesCycle",
+        5.352,
+        0.0,
+        0.0,
+        "ScootinCircles_r4.wav",
+        5.277083333,
+        0.7,
+        "models/fnemotes/scootin_circles/scootin_circles_r14.vmdl",
+        "models/fnemotes/scootin_circles_prop/scootin_circles_prop_r14.vmdl",
+        true,
+        -90.0,
+        true,
+        "ScootinCircles_r4_intro.wav",
+        0.714645833,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Jump Rope Jig",
+        false,
+        "JumpRopeJig",
+        0.733,
+        "JumpRopeJigCycle",
+        9.567,
+        0.0,
+        0.0,
+        "JumpRopeJig_r4.wav",
+        19.133416667,
+        0.7,
+        "models/fnemotes/jump_rope_jig/jump_rope_jig_r14.vmdl",
+        "models/fnemotes/jump_rope_jig_prop/jump_rope_jig_prop_r14.vmdl",
+        true,
+        -90.0,
+        true,
+        "JumpRopeJig_r4_intro.wav",
+        0.733,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Diplodoculus",
+        false,
+        "LilDiplodoculus",
+        0.5,
+        "LilDiplodoculusCycle",
+        7.7333,
+        0.0,
+        0.0,
+        "LilDiplodoculus_r4.wav",
+        7.7419375,
+        0.7,
+        "models/fnemotes/lil_diplodoculus/lil_diplodoculus_r14.vmdl",
+        "models/fnemotes/lil_diplodoculus_prop/lil_diplodoculus_prop_r14.vmdl",
+        true,
+        -90.0,
+        true,
+        "LilDiplodoculus_r4_intro.wav",
+        0.306645833,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Sunny Stroll",
+        true,
+        "SunnyStroll",
+        0.8,
+        "SunnyStrollCycle",
+        13.0667,
+        0.0,
+        0.0,
+        "SunnyStroll_r4.wav",
+        29.866770833,
+        0.7,
+        "models/fnemotes/sunny_stroll/sunny_stroll_r14.vmdl",
+        "models/fnemotes/sunny_stroll_prop/sunny_stroll_prop_r14.vmdl",
+        true,
+        -90.0,
+        true,
+        "SunnyStroll_r4_intro.wav",
+        0.800229167,
+        true,
+        13.779527559,
+        0.0,
+        70.866141732
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Royal Ride",
+        false,
+        "RoyalRide",
+        1.4667,
+        "RoyalRideCycle",
+        6.0,
+        0.0,
+        0.0,
+        "RoyalRide_r6.wav",
+        18.1,
+        0.7,
+        "models/fnemotes/royal_ride/royal_ride_r14.vmdl",
+        "models/fnemotes/royal_ride_prop/royal_ride_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "RoyalRide_r6_intro.wav",
+        1.233333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Big Jellyfish",
+        false,
+        "LilBigJellyfish",
+        1.7,
+        "LilBigJellyfishCycle",
+        10.2,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/lil_big_jellyfish/lil_big_jellyfish_r14.vmdl",
+        "models/fnemotes/lil_big_jellyfish_prop/lil_big_jellyfish_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Street Sweeper",
+        false,
+        "LilStreetSweeper",
+        1.7675,
+        "LilStreetSweeperCycle",
+        6.9992,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/lil_street_sweeper/lil_street_sweeper_r14.vmdl",
+        "models/fnemotes/lil_street_sweeper_prop/lil_street_sweeper_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Scooby Gang Run",
+        false,
+        "ScoobyGangRun",
+        1.2333,
+        "ScoobyGangRunCycle",
+        6.0333,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/scooby_gang_run/scooby_gang_run_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Prized Piggy Bank",
+        false,
+        "LilPrizedPiggyBank",
+        0.8,
+        "LilPrizedPiggyBankCycle",
+        9.0,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/lil_prized_piggy_bank/lil_prized_piggy_bank_r14.vmdl",
+        "models/fnemotes/lil_prized_piggy_bank_prop/lil_prized_piggy_bank_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Jake Car",
+        false,
+        "JakeCar",
+        1.6,
+        "JakeCarCycle",
+        8.4,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/jake_car/jake_car_r14.vmdl",
+        "models/fnemotes/jake_car_prop/jake_car_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Metal Detectin'",
+        false,
+        "MetalDetectin",
+        0.6,
+        "MetalDetectinCycle",
+        10.8667,
+        0.0,
+        0.0,
+        "MetalDetectin_r6.wav",
+        10.9,
+        0.7,
+        "models/fnemotes/metal_detectin/metal_detectin_r14.vmdl",
+        "models/fnemotes/metal_detectin_prop/metal_detectin_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "MetalDetectin_r6_intro.wav",
+        1.187458333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Sparrow Run",
+        false,
+        "SparrowRun",
+        4.1333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "SparrowRun_r6.wav",
+        31.384625,
+        0.7,
+        "models/fnemotes/sparrow_run/sparrow_run_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "SparrowRun_r6_intro.wav",
+        0.1
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Jubi Slide",
+        false,
+        "JubiSlide",
+        6.9212,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "JubiSlide_r6.wav",
+        27.600083,
+        0.7,
+        "models/fnemotes/jubi_slide/jubi_slide_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "JubiSlide_r6_intro.wav",
+        0.115041667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Pitcycle",
+        false,
+        "Pitcycle",
+        1.57,
+        "PitcycleCycle",
+        6.8967,
+        0.0,
+        0.0,
+        "Pitcycle_r6.wav",
+        22.08,
+        0.7,
+        "models/fnemotes/pitcycle/pitcycle_r14.vmdl",
+        "models/fnemotes/pitcycle_prop/pitcycle_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "Pitcycle_r6_intro.wav",
+        1.57,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Wind Up",
+        false,
+        "WindUp",
+        4.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "WindUp_r6.wav",
+        18.666687,
+        0.7,
+        "models/fnemotes/wind_up/wind_up_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Fishy Flourish",
+        false,
+        "FishyFlourish",
+        9.3391,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "FishyFlourish_r6.wav",
+        18.666687,
+        0.7,
+        "models/fnemotes/fishy_flourish/fishy_flourish_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Shanty for a Squad",
+        false,
+        "ShantyForASquad",
+        0.6,
+        "ShantyForASquadCycle",
+        10.1,
+        0.0,
+        0.0,
+        "ShantyForASquad_r6.wav",
+        60.400146,
+        0.7,
+        "models/fnemotes/shanty_for_a_squad/shanty_for_a_squad_r14.vmdl",
+        "models/fnemotes/shanty_for_a_squad_prop/shanty_for_a_squad_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "ShantyForASquad_r6_intro.wav",
+        0.85,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "shanty_for_a_squad_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_ShallWe_Follower_FE.0",
+          "offset": [
+            7.874015748031496,
+            31.496062992125985,
+            0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role1_scene_271c50d916fe.vmdl",
+          "sequence": "GroupShantyForASquadRole1",
+          "prop": "models/fnemotes/shanty_for_a_squad_role1_prop/shanty_for_a_squad_role1_prop_r14.vmdl",
+          "afterSequence": "GroupShantyForASquadRole1Cycle",
+          "introSeconds": 0.5999794,
+          "cycleSeconds": 10.100020599999999,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role1_scene_271c50d916fe.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role1_participant_271c50d916fe.vmdl",
+          "assetId": "861b7db56f945357af830c3059e914d6"
+        },
+        {
+          "id": "shanty_for_a_squad_role2",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_ShallWe_Follower_FE.0",
+          "offset": [
+            7.874015748031496,
+            62.99212598425197,
+            0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role2_scene_328cc357dba0.vmdl",
+          "sequence": "GroupShantyForASquadRole1",
+          "prop": "models/fnemotes/shanty_for_a_squad_role1_prop/shanty_for_a_squad_role1_prop_r14.vmdl",
+          "afterSequence": "GroupShantyForASquadRole1Cycle",
+          "introSeconds": 0.5999794,
+          "cycleSeconds": 10.100020599999999,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role2_scene_328cc357dba0.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role2_participant_328cc357dba0.vmdl",
+          "assetId": "5761c9f2cfda00e28e60f021a04550a7"
+        },
+        {
+          "id": "shanty_for_a_squad_role3",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_ShallWe_Follower_FE.0",
+          "offset": [
+            0.0,
+            94.48818897637796,
+            0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role3_scene_6f482d950226.vmdl",
+          "sequence": "GroupShantyForASquadRole1",
+          "prop": "models/fnemotes/shanty_for_a_squad_role1_prop/shanty_for_a_squad_role1_prop_r14.vmdl",
+          "afterSequence": "GroupShantyForASquadRole1Cycle",
+          "introSeconds": 0.5999794,
+          "cycleSeconds": 10.100020599999999,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role3_scene_6f482d950226.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/shanty_for_a_squad_role1/shanty_for_a_squad_role3_participant_6f482d950226.vmdl",
+          "assetId": "09e801eb34e17ff4d904f6474111de7f"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "34493b9fe12fbc0bf7358611e57a084d"
+    },
+    {
+      "values": [
+        "Fancy Footwork",
+        false,
+        "FancyFootwork",
+        4.1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "FancyFootwork_r6.wav",
+        4.216792,
+        0.7,
+        "models/fnemotes/fancy_footwork/fancy_footwork_r14.vmdl",
+        "models/fnemotes/fancy_footwork_prop/fancy_footwork_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Saucer",
+        false,
+        "LilSaucer",
+        5.9667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "LilSaucer_r7.wav",
+        3.959104,
+        0.7,
+        "models/fnemotes/lil_saucer/lil_saucer_r14.vmdl",
+        "models/fnemotes/lil_saucer_prop/lil_saucer_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 4,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Leapin'",
+        false,
+        "Leapin",
+        5.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Leapin_r6.wav",
+        40.0,
+        0.7,
+        "models/fnemotes/leapin/leapin_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Clean Sweep",
+        false,
+        "CleanSweepIntro",
+        10.6667,
+        "CleanSweepLoop",
+        10.6667,
+        0.0,
+        0.0,
+        "CleanSweepIntro_r6.wav",
+        11.8545,
+        0.7,
+        "models/fnemotes/clean_sweep/clean_sweep_r14.vmdl",
+        "models/fnemotes/clean_sweep_prop/clean_sweep_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Focused",
+        false,
+        "Focused",
+        2.8,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Focused_r6.wav",
+        2.791125,
+        0.7,
+        "models/fnemotes/focused/focused_r14.vmdl",
+        "models/fnemotes/focused_prop/focused_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "Focused_r6_intro.wav",
+        0.291,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Sypher's Strut",
+        false,
+        "SypherSStrut",
+        0.9414,
+        "SypherSStrutCycle",
+        9.8919,
+        0.0,
+        0.0,
+        "SypherSStrut_r6.wav",
+        37.647062,
+        0.7,
+        "models/fnemotes/sypher_s_strut/sypher_s_strut_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Billy Bounce",
+        false,
+        "BillyBounceIntro",
+        11.2333,
+        "BillyBounceLoop",
+        11.2333,
+        0.0,
+        0.0,
+        "BillyBounceIntro_r6.wav",
+        22.466646,
+        0.7,
+        "models/fnemotes/billy_bounce/billy_bounce_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Cartwheelin'",
+        false,
+        "Cartwheelin",
+        1.7333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Cartwheelin_r6.wav",
+        2.807479,
+        0.7,
+        "models/fnemotes/cartwheelin/cartwheelin_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Full Tilt",
+        false,
+        "FullTiltIntro",
+        0.8,
+        "FullTiltLoop",
+        0.8,
+        0.0,
+        0.0,
+        "FullTiltIntro_r6.wav",
+        11.9815,
+        0.7,
+        "models/fnemotes/full_tilt/full_tilt_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "FullTiltIntro_r6_intro.wav",
+        5.9565625
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Cry For Me",
+        false,
+        "CryForMe",
+        0.5,
+        "CryForMeCycle",
+        15.5,
+        0.0,
+        0.0,
+        "CryForMe_r6.wav",
+        31.0,
+        0.7,
+        "models/fnemotes/cry_for_me/cry_for_me_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "CryForMe_r6_intro.wav",
+        0.3
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Beggin'",
+        false,
+        "Beggin",
+        0.8,
+        "BegginCycle",
+        7.4333,
+        0.0,
+        0.0,
+        "Beggin_r6.wav",
+        14.866667,
+        0.7,
+        "models/fnemotes/beggin/beggin_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "Beggin_r6_intro.wav",
+        15.5
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Barrier Breaker",
+        false,
+        "BarrierBreaker",
+        0.7333,
+        "BarrierBreakerCycle",
+        9.9333,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/barrier_breaker/barrier_breaker_r14_ec6b4d2717e6.vmdl",
+        "models/fnemotes/barrier_breaker_prop/barrier_breaker_prop_r14_53923ae41d19.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "two",
+        false,
+        "Two",
+        0.5667,
+        "TwoCycle",
+        7.5333,
+        0.0,
+        0.0,
+        "Two_r6.wav",
+        15.066667,
+        0.7,
+        "models/fnemotes/two/two_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Two_r6_intro.wav",
+        0.4
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Shady Mobile",
+        false,
+        "LilShadyMobile",
+        2.0333,
+        "LilShadyMobileCycle",
+        20.2,
+        0.0,
+        0.0,
+        "LilShadyMobile_r6.wav",
+        20.189708,
+        0.7,
+        "models/fnemotes/lil_shady_mobile/lil_shady_mobile_r14.vmdl",
+        "models/fnemotes/lil_shady_mobile_prop/lil_shady_mobile_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "LilShadyMobile_r6_intro.wav",
+        2.033333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "T-Pose",
+        false,
+        "TPoseIntro",
+        1.2,
+        "TPoseIntroCycle",
+        12.8,
+        0.0,
+        0.0,
+        "TPoseIntro_r6.wav",
+        12.781625,
+        0.7,
+        "models/fnemotes/t_pose/t_pose_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "TPoseIntro_r6_intro.wav",
+        3.495875
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Neighborly Hang",
+        false,
+        "NeighborlyHang",
+        14.9,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/neighborly_hang/neighborly_hang_r14_4f1a041856e4.vmdl",
+        "models/fnemotes/neighborly_hang_prop/neighborly_hang_prop_r14_d23e639f753d.vmdl",
+        false,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 6,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Get Uptempo",
+        false,
+        "GetUptempo",
+        9.6333,
+        "GetUptempoCycle",
+        3.5,
+        0.0,
+        0.0,
+        "GetUptempo_r6.wav",
+        15.483875,
+        0.7,
+        "models/fnemotes/get_uptempo/get_uptempo_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "GetUptempo_r6_intro.wav",
+        9.063104167
+      ],
+      "rarity": 1,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lil' Circuit Racer",
+        false,
+        "LilCircuitRacer",
+        0.8333,
+        "LilCircuitRacerCycle",
+        11.6,
+        0.0,
+        0.0,
+        "LilCircuitRacer_r7.wav",
+        11.6,
+        0.7,
+        "models/fnemotes/lil_circuit_racer/lil_circuit_racer_r14.vmdl",
+        "models/fnemotes/lil_circuit_racer_prop/lil_circuit_racer_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Sandstorm",
+        false,
+        "Sandstorm",
+        0.4333,
+        "SandstormCycle",
+        7.0667,
+        0.0,
+        0.0,
+        "Sandstorm_r11.wav",
+        28.266667,
+        0.7,
+        "models/fnemotes/sandstorm/sandstorm_r14.vmdl",
+        "models/fnemotes/sandstorm_prop/sandstorm_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "Sandstorm_r11_intro.wav",
+        0.433333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Moongazer",
+        false,
+        "Moongazer",
+        0.7659,
+        "MoongazerCycle",
+        11.7341,
+        0.0,
+        0.0,
+        "Moongazer_r6.wav",
+        11.733354,
+        0.7,
+        "models/fnemotes/moongazer/moongazer_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Moongazer_r6_intro.wav",
+        0.7659375
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "moongazer_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Memory.0",
+          "offset": [
+            47.24409448818898,
+            -0.0,
+            0.0
+          ],
+          "yaw": 180.0,
+          "facing": "toward_host",
+          "model": "models/fnemotes/moongazer/moongazer_role1_scene_c040aa682746.vmdl",
+          "sequence": "Moongazer",
+          "prop": null,
+          "afterSequence": "MoongazerCycle",
+          "introSeconds": 0.7659,
+          "cycleSeconds": 11.7341,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/moongazer/moongazer_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/moongazer/moongazer_role1_scene_c040aa682746.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 180.0,
+          "participantModel": "models/fnemotes/moongazer/moongazer_role1_participant_c040aa682746.vmdl",
+          "assetId": "e74ff16e409f73908e76f010b5e1d630"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "03c1cb1c4ea6e4516629df400b29a3fe"
+    },
+    {
+      "values": [
+        "No Tears",
+        false,
+        "NoTears",
+        0.5333,
+        "NoTearsCycle",
+        6.7,
+        0.0,
+        0.0,
+        "NoTears_r6.wav",
+        13.399958,
+        0.7,
+        "models/fnemotes/no_tears/no_tears_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "NoTears_r6_intro.wav",
+        0.533333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Crabby",
+        false,
+        "Crabby",
+        7.6333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Crabby_r7.wav",
+        30.4,
+        0.7,
+        "models/fnemotes/crabby/crabby_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Lazer Blast",
+        false,
+        "LazerBlast",
+        6.2,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "LazerBlast_r6.wav",
+        16.551729,
+        0.7,
+        "models/fnemotes/lazer_blast/lazer_blast_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Boing!",
+        false,
+        "Boing",
+        1.3333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Boing_r6.wav",
+        0.985229,
+        0.7,
+        "models/fnemotes/boing/boing_r14.vmdl",
+        "models/fnemotes/boing_prop/boing_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Love Me Not",
+        false,
+        "LoveMeNot",
+        0.5333,
+        "LoveMeNotCycle",
+        8.4333,
+        0.0,
+        0.0,
+        "LoveMeNot_r6.wav",
+        16.866667,
+        0.7,
+        "models/fnemotes/love_me_not/love_me_not_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "LoveMeNot_r6_intro.wav",
+        0.333333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Fireball",
+        false,
+        "Fireball",
+        1.0667,
+        "FireballCycle",
+        7.8,
+        0.0,
+        0.0,
+        "Fireball_r6.wav",
+        15.6,
+        0.7,
+        "models/fnemotes/fireball/fireball_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "Fireball_r6_intro.wav",
+        0.966666667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Young Black & Rich",
+        false,
+        "YoungBlackRich",
+        0.5667,
+        "YoungBlackRichCycle",
+        7.3667,
+        0.0,
+        0.0,
+        "YoungBlackRich_r6.wav",
+        14.733333,
+        0.7,
+        "models/fnemotes/young_black_rich/young_black_rich_r14.vmdl",
+        "models/fnemotes/young_black_rich_prop/young_black_rich_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "YoungBlackRich_r6_intro.wav",
+        15.133333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Look at Me",
+        false,
+        "LookAtMe",
+        0.8667,
+        "LookAtMeCycle",
+        6.9333,
+        0.0,
+        0.0,
+        "LookAtMe_r6.wav",
+        6.859979,
+        0.7,
+        "models/fnemotes/look_at_me/look_at_me_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "LookAtMe_r6_intro.wav",
+        0.866666667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Bye Bye Bye",
+        false,
+        "ByeByeBye",
+        0.7,
+        "ByeByeByeCycle",
+        11.1,
+        0.0,
+        0.0,
+        "ByeByeBye_r6.wav",
+        22.200125,
+        0.7,
+        "models/fnemotes/bye_bye_bye/bye_bye_bye_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "ByeByeBye_r6_intro.wav",
+        0.7
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "bye_bye_bye_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Farewell.0",
+          "offset": [
+            -39.37007874015748,
+            39.37007874015748,
+            0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/bye_bye_bye/bye_bye_bye_role1_scene_71ba87717f72.vmdl",
+          "sequence": "ByeByeBye",
+          "prop": null,
+          "afterSequence": "ByeByeByeCycle",
+          "introSeconds": 0.7,
+          "cycleSeconds": 11.1,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/bye_bye_bye/bye_bye_bye_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/bye_bye_bye/bye_bye_bye_role1_scene_71ba87717f72.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/bye_bye_bye/bye_bye_bye_role1_participant_71ba87717f72.vmdl",
+          "assetId": "4ff327333d729519a21845071c85f482"
+        },
+        {
+          "id": "bye_bye_bye_role2",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Farewell.0",
+          "offset": [
+            -39.37007874015748,
+            -39.37007874015748,
+            0.0
+          ],
+          "yaw": -0.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/bye_bye_bye/bye_bye_bye_role2_scene_f1e4c765b3b5.vmdl",
+          "sequence": "ByeByeBye",
+          "prop": null,
+          "afterSequence": "ByeByeByeCycle",
+          "introSeconds": 0.7,
+          "cycleSeconds": 11.1,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/bye_bye_bye/bye_bye_bye_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/bye_bye_bye/bye_bye_bye_role2_scene_f1e4c765b3b5.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -0.0,
+          "participantModel": "models/fnemotes/bye_bye_bye/bye_bye_bye_role2_participant_f1e4c765b3b5.vmdl",
+          "assetId": "df6e3aa8849b0ee018efc4fcb3b6bded"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "2e803b06214593c6094ffa77fc78d86f"
+    },
+    {
+      "values": [
+        "Mine",
+        false,
+        "Mine",
+        2.7005,
+        "MineCycle",
+        7.7662,
+        0.0,
+        0.0,
+        "Mine_r6.wav",
+        15.533354,
+        0.7,
+        "models/fnemotes/mine/mine_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Mine_r6_intro.wav",
+        2.700458333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Bouncer",
+        false,
+        "Bouncer",
+        3.0667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Bouncer_r7.wav",
+        24.533333,
+        0.7,
+        "models/fnemotes/bouncer/bouncer_r14.vmdl",
+        "models/fnemotes/bouncer_prop/bouncer_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "Bouncer_r7_intro.wav",
+        1.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Breakneck",
+        false,
+        "Breakneck",
+        8.2667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Breakneck_r6.wav",
+        33.066667,
+        0.7,
+        "models/fnemotes/breakneck/breakneck_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Raise The Roof",
+        false,
+        "RaiseTheRoof",
+        4.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "RaiseTheRoof_r6.wav",
+        37.333396,
+        0.7,
+        "models/fnemotes/raise_the_roof/raise_the_roof_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Rakai Emote",
+        false,
+        "TheRakaiEmote",
+        0.4333,
+        "TheRakaiEmoteCycle",
+        13.7,
+        0.0,
+        0.0,
+        "TheRakaiEmote_r6.wav",
+        41.1,
+        0.7,
+        "models/fnemotes/the_rakai_emote/the_rakai_emote_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "TheRakaiEmote_r6_intro.wav",
+        0.433333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Deep Thought",
+        false,
+        "DeepThought",
+        1.7333,
+        "DeepThoughtCycle",
+        10.8333,
+        0.0,
+        0.0,
+        "DeepThought_r6.wav",
+        21.671667,
+        0.7,
+        "models/fnemotes/deep_thought/deep_thought_r14.vmdl",
+        "models/fnemotes/deep_thought_prop/deep_thought_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "DeepThought_r6_intro.wav",
+        1.733333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Tangled Up (Lokee Remix)",
+        false,
+        "TangledUpLokeeRemix",
+        0.5,
+        "TangledUpLokeeRemixCycle",
+        15.2333,
+        0.0,
+        0.0,
+        "TangledUpLokeeRemix_r6.wav",
+        15.233333,
+        0.7,
+        "models/fnemotes/tangled_up_lokee_remix/tangled_up_lokee_remix_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "TangledUpLokeeRemix_r6_intro.wav",
+        0.3
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Viper",
+        false,
+        "TheViper",
+        0.8333,
+        "TheViperCycle",
+        11.8667,
+        0.0,
+        0.0,
+        "TheViper_r6.wav",
+        11.866646,
+        0.7,
+        "models/fnemotes/the_viper/the_viper_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "TheViper_r6_intro.wav",
+        0.833333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Feel It",
+        false,
+        "FeelIt",
+        1.3669605,
+        "FeelItCycle",
+        7.9663725,
+        0.0,
+        0.0,
+        "FeelIt_r6.wav",
+        15.933354,
+        0.7,
+        "models/fnemotes/feel_it_group_leader/feel_it_group_leader_r14_519bf0bc3447.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "FeelIt_r6_intro.wav",
+        1.366958333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        false
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "feel_it_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Harmony_Follower.0",
+          "offset": [
+            39.37007874015711,
+            -5.328594238668327e-06,
+            0.0
+          ],
+          "yaw": 180.0,
+          "facing": "host_relative",
+          "model": "models/fnemotes/feel_it_role1/feel_it_role1_scene_2a7200a6e108.vmdl",
+          "sequence": "GroupFeelItRole1",
+          "prop": null,
+          "afterSequence": "GroupFeelItRole1Cycle",
+          "introSeconds": 1.3669605,
+          "cycleSeconds": 7.966372499999999,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/feel_it_role1/feel_it_role1_r14_51da51881115.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/feel_it_role1/feel_it_role1_scene_2a7200a6e108.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 180.0,
+          "participantModel": "models/fnemotes/feel_it_role1/feel_it_role1_participant_2a7200a6e108.vmdl",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": true,
+            "position": [
+              39.37007874015711,
+              -5.328594238668327e-06,
+              0.0
+            ],
+            "yaw": 180.0,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": -180.0
+          },
+          "assetId": "24f17b978b6d9b030ad60323230365a7"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "d31d44bbac2112331ac4b7607e9260a5"
+    },
+    {
+      "values": [
+        "GEEK TIMË",
+        false,
+        "GeekTim",
+        0.4667,
+        "GeekTimCycle",
+        12.1667,
+        0.0,
+        0.0,
+        "GeekTim_r7.wav",
+        24.333333,
+        0.7,
+        "models/fnemotes/geek_tim/geek_tim_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        "GeekTim_r7_intro.wav",
+        0.466666667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Outlaw",
+        false,
+        "Outlaw",
+        0.4002,
+        "OutlawCycle",
+        8.9665,
+        0.0,
+        0.0,
+        "Outlaw_r6.wav",
+        17.933375,
+        0.7,
+        "models/fnemotes/outlaw/outlaw_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "Outlaw_r6_intro.wav",
+        0.28075
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Rocket Rodeo",
+        false,
+        "RocketRodeo",
+        8.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "RocketRodeo_r6.wav",
+        8.015583,
+        0.7,
+        "models/fnemotes/rocket_rodeo/rocket_rodeo_r14.vmdl",
+        "models/fnemotes/rocket_rodeo_prop/rocket_rodeo_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "RocketRodeo_r6_intro.wav",
+        0.920416667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 4,
+      "vehicle": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "Pizza Party",
+        false,
+        "PizzaPartyIntro",
+        4.8333,
+        "PizzaPartyIntroCycle",
+        6.7,
+        0.0,
+        0.0,
+        "PizzaPartyIntro_r11.wav",
+        6.666667,
+        0.7,
+        "models/fnemotes/pizza_party/pizza_party_r14.vmdl",
+        "models/fnemotes/pizza_party_prop/pizza_party_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "PizzaPartyIntro_r11_intro.wav",
+        9.496,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Wasteland Rock",
+        false,
+        "WastelandRock",
+        0.8333,
+        "WastelandRockCycle",
+        6.4,
+        0.0,
+        0.0,
+        "WastelandRock_r14.wav",
+        51.2,
+        0.7,
+        "models/fnemotes/wasteland_rock/wasteland_rock_r14.vmdl",
+        "models/fnemotes/wasteland_rock_prop/wasteland_rock_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "WastelandRock_r14_intro.wav",
+        3.25,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "wasteland_rock_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_QuickBurst_GuitarSparks.0",
+          "offset": [
+            45.275584156867595,
+            -47.244100616071925,
+            0.0
+          ],
+          "yaw": 4.576567491109856e-21,
+          "facing": "host_relative",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": false,
+            "position": [
+              45.275584156867595,
+              -47.244100616071925,
+              0.0
+            ],
+            "yaw": 4.576567491109856e-21,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 0.0
+          },
+          "model": "models/fnemotes/wasteland_rock_role1/wasteland_rock_role1_scene_5ec2ca2f5b8a.vmdl",
+          "sequence": "GroupWastelandRockRole1",
+          "prop": "models/fnemotes/wasteland_rock_role1_prop/wasteland_rock_role1_prop_r14.vmdl",
+          "afterSequence": "GroupWastelandRockRole1Cycle",
+          "introSeconds": 0.8333333,
+          "cycleSeconds": 6.3999997,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/wasteland_rock_role1/wasteland_rock_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/wasteland_rock_role1/wasteland_rock_role1_scene_5ec2ca2f5b8a.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 4.576567491109856e-21,
+          "participantModel": "models/fnemotes/wasteland_rock_role1/wasteland_rock_role1_participant_5ec2ca2f5b8a.vmdl",
+          "assetId": "df9aa998d6b299b5d33922f5b32b8d57"
+        },
+        {
+          "id": "wasteland_rock_role2",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_QuickBurst_Drums.0",
+          "offset": [
+            -1.2788626172803989e-05,
+            -94.4881889763771,
+            0.0
+          ],
+          "yaw": 4.576567491109856e-21,
+          "facing": "host_relative",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": false,
+            "position": [
+              -1.2788626172803989e-05,
+              -94.4881889763771,
+              0.0
+            ],
+            "yaw": 4.576567491109856e-21,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 0.0
+          },
+          "model": "models/fnemotes/wasteland_rock_role2/wasteland_rock_role2_scene_4dbc35c184e3.vmdl",
+          "sequence": "GroupWastelandRockRole2",
+          "prop": "models/fnemotes/wasteland_rock_role2_prop/wasteland_rock_role2_prop_r14.vmdl",
+          "afterSequence": "GroupWastelandRockRole2Cycle",
+          "introSeconds": 0.8333333,
+          "cycleSeconds": 6.3999997,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/wasteland_rock_role2/wasteland_rock_role2_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/wasteland_rock_role2/wasteland_rock_role2_scene_4dbc35c184e3.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 4.576567491109856e-21,
+          "participantModel": "models/fnemotes/wasteland_rock_role2/wasteland_rock_role2_participant_4dbc35c184e3.vmdl",
+          "assetId": "37bf6e827d1f2802335d9382c6753969"
+        },
+        {
+          "id": "wasteland_rock_role3",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_QuickBurst_Speakers.0",
+          "offset": [
+            -39.3700851344702,
+            -47.24408915959432,
+            0.0
+          ],
+          "yaw": 4.576567491109856e-21,
+          "facing": "host_relative",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": false,
+            "position": [
+              -39.3700851344702,
+              -47.24408915959432,
+              0.0
+            ],
+            "yaw": 4.576567491109856e-21,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 0.0
+          },
+          "model": "models/fnemotes/wasteland_rock_role3/wasteland_rock_role3_scene_0679ac8aefe7.vmdl",
+          "sequence": "GroupWastelandRockRole3",
+          "prop": "models/fnemotes/wasteland_rock_role3_prop/wasteland_rock_role3_prop_r14.vmdl",
+          "afterSequence": "GroupWastelandRockRole3Cycle",
+          "introSeconds": 0.8333333,
+          "cycleSeconds": 6.3999997,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/wasteland_rock_role3/wasteland_rock_role3_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/wasteland_rock_role3/wasteland_rock_role3_scene_0679ac8aefe7.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 4.576567491109856e-21,
+          "participantModel": "models/fnemotes/wasteland_rock_role3/wasteland_rock_role3_participant_0679ac8aefe7.vmdl",
+          "assetId": "58e8ca0ab06371a328d87422dc01b0a5"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "516c1335514592e45d314e59ba15e85a"
+    },
+    {
+      "values": [
+        "Me & You",
+        false,
+        "MeYou",
+        0.6687,
+        "MeYouCycle",
+        8.198,
+        0.0,
+        0.0,
+        "MeYou_r14.wav",
+        16.469812,
+        0.7,
+        "models/fnemotes/me_you/me_you_r14.vmdl",
+        "models/fnemotes/me_you_prop/me_you_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "MeYou_r14_intro.wav",
+        0.6686875,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "me_you_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Rotisserie_Follower.0",
+          "offset": [
+            7.4600319341356605e-06,
+            55.11811023621998,
+            0.0
+          ],
+          "yaw": 4.576567491109856e-21,
+          "facing": "host_relative",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": false,
+            "position": [
+              7.4600319341356605e-06,
+              55.11811023621998,
+              0.0
+            ],
+            "yaw": 4.576567491109856e-21,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 0.0
+          },
+          "model": "models/fnemotes/me_you_role1/me_you_role1_scene_6fac544ef2da.vmdl",
+          "sequence": "GroupMeYouRole1",
+          "prop": "models/fnemotes/me_you_role1_prop/me_you_role1_prop_r14.vmdl",
+          "afterSequence": "GroupMeYouRole1Cycle",
+          "introSeconds": 0.6334994,
+          "cycleSeconds": 8.2331676,
+          "embeddedProps": true,
+          "unplacedModel": "models/fnemotes/me_you_role1/me_you_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/me_you_role1/me_you_role1_scene_6fac544ef2da.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 4.576567491109856e-21,
+          "participantModel": "models/fnemotes/me_you_role1/me_you_role1_participant_6fac544ef2da.vmdl",
+          "assetId": "35b9e38ad59be38fb83a50949dd5becb"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "ebafd83588719e45618b2c2f67a87dc8"
+    },
+    {
+      "values": [
+        "Arachrobatics",
+        false,
+        "Arachrobatics",
+        0.3667,
+        "ArachrobaticsCycle",
+        2.4,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/arachrobatics/arachrobatics_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 6,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Evasive Maneuvers",
+        false,
+        "EvasiveManeuvers",
+        0.4334,
+        "EvasiveManeuversCycle",
+        7.2999,
+        0.0,
+        0.0,
+        "EvasiveManeuvers_r14.wav",
+        23.518917,
+        0.7,
+        "models/fnemotes/evasive_maneuvers/evasive_maneuvers_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 8,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "VicBlends",
+        false,
+        "Vicblends",
+        1.0341889,
+        "VicblendsCycle",
+        8.1958111,
+        0.0,
+        0.0,
+        "Vicblends_r14.wav",
+        8.299979,
+        0.7,
+        "models/fnemotes/vicblends_group_leader/vicblends_group_leader_r14_6e8c5106ad5a.vmdl",
+        "models/fnemotes/vicblends_group_leader_prop/vicblends_group_leader_prop_r14_b2b1f98ba82e.vmdl",
+        false,
+        -90.0,
+        false,
+        "Vicblends_r14_intro.wav",
+        1.033666667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "vicblends_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Snippet_Sync_Follower.0",
+          "offset": [
+            43.307086614172825,
+            -5.861453662535161e-06,
+            0.0
+          ],
+          "yaw": 4.576567491109856e-21,
+          "unplacedModel": "models/fnemotes/vicblends_role1/vicblends_role1_r14_a7ffaa397225.vmdl",
+          "formationBaked": true,
+          "model": "models/fnemotes/vicblends_role1/vicblends_role1_scene_35c244c94e70.vmdl",
+          "sequence": "GroupVicblendsRole1",
+          "prop": "models/fnemotes/vicblends_role1_prop/vicblends_role1_prop_r14_b46dd6cfc7a7.vmdl",
+          "afterSequence": "GroupVicblendsRole1Cycle",
+          "introSeconds": 0.96662045,
+          "cycleSeconds": 8.30004555,
+          "embeddedProps": true,
+          "sceneModel": "models/fnemotes/vicblends_role1/vicblends_role1_scene_35c244c94e70.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 4.576567491109856e-21,
+          "participantModel": "models/fnemotes/vicblends_role1/vicblends_role1_participant_35c244c94e70.vmdl",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": true,
+            "position": [
+              43.307086614172825,
+              -5.861453662535161e-06,
+              0.0
+            ],
+            "yaw": 4.576567491109856e-21,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 0.0
+          },
+          "assetId": "5a1a17190a2a18fb750b8b8916e5bddc"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "a4a09a3f8f0f2ede20fd07fecc6547a8"
+    },
+    {
+      "values": [
+        "Zoidberg Scuttle",
+        false,
+        "ZoidbergScuttle",
+        0.5333,
+        "ZoidbergScuttleCycle",
+        3.8667,
+        0.0,
+        0.0,
+        "ZoidbergScuttle_r14.wav",
+        2.417792,
+        0.7,
+        "models/fnemotes/zoidberg_scuttle/zoidberg_scuttle_r14.vmdl",
+        "models/fnemotes/zoidberg_scuttle_prop/zoidberg_scuttle_prop_r14.vmdl",
+        true,
+        -90.0,
+        false,
+        "ZoidbergScuttle_r14_intro.wav",
+        7.417791667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Get H.O.T.",
+        false,
+        "GetHOT",
+        0.8333,
+        "GetHOTCycle",
+        6.8667,
+        0.0,
+        0.0,
+        "GetHOT_r14.wav",
+        13.733313,
+        0.7,
+        "models/fnemotes/get_h_o_t/get_h_o_t_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "GetHOT_r14_intro.wav",
+        0.833333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Boney Bounce",
+        false,
+        "BoneyBounce",
+        0.3333,
+        "BoneyBounceCycle",
+        8.4333,
+        0.0,
+        0.0,
+        "BoneyBounce_r14.wav",
+        16.866667,
+        0.7,
+        "models/fnemotes/boney_bounce/boney_bounce_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "BoneyBounce_r14_intro.wav",
+        0.333333333
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Stoic",
+        false,
+        "Stoic",
+        0.9333,
+        "StoicCycle",
+        9.6,
+        0.0,
+        0.0,
+        "Stoic_r14.wav",
+        9.6,
+        0.7,
+        "models/fnemotes/stoic/stoic_r14.vmdl",
+        "models/fnemotes/stoic_prop/stoic_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "Stoic_r14_intro.wav",
+        0.933333333,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "stoic_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Ordinary_Drums.0",
+          "offset": [
+            -78.74014788884459,
+            70.8661523894713,
+            0.0
+          ],
+          "yaw": -30.000000000000004,
+          "unplacedModel": "models/fnemotes/stoic_role1/stoic_role1_r14_fa0cd0bedba8.vmdl",
+          "formationBaked": true,
+          "model": "models/fnemotes/stoic_role1/stoic_role1_scene_8589526de4b1.vmdl",
+          "sequence": "GroupStoicRole1",
+          "prop": "models/fnemotes/stoic_role1_prop/stoic_role1_prop_r14_dd86dcdbb7ca.vmdl",
+          "afterSequence": "GroupStoicRole1Cycle",
+          "introSeconds": 0.93174934,
+          "cycleSeconds": 9.56825066,
+          "embeddedProps": true,
+          "sceneModel": "models/fnemotes/stoic_role1/stoic_role1_scene_8589526de4b1.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -30.000000000000004,
+          "participantModel": "models/fnemotes/stoic_role1/stoic_role1_participant_8589526de4b1.vmdl",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": false,
+            "position": [
+              -78.74014788884459,
+              70.8661523894713,
+              0.0
+            ],
+            "yaw": -30.000000000000004,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 29.999999999999996
+          },
+          "assetId": "58d20ebee49807321735ddfa5db0b4d9"
+        },
+        {
+          "id": "stoic_role2",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Ordinary_AcousticGuitar.0",
+          "offset": [
+            1.119004790120349e-05,
+            82.67716535432997,
+            0.0
+          ],
+          "yaw": -50.000000000000014,
+          "unplacedModel": "models/fnemotes/stoic_role2/stoic_role2_r14_cb8f02200bfa.vmdl",
+          "formationBaked": true,
+          "model": "models/fnemotes/stoic_role2/stoic_role2_scene_adfa759fb752.vmdl",
+          "sequence": "GroupStoicRole2",
+          "prop": "models/fnemotes/stoic_role2_prop/stoic_role2_prop_r14_56610332ecc8.vmdl",
+          "afterSequence": "GroupStoicRole2Cycle",
+          "introSeconds": 0.93652725,
+          "cycleSeconds": 9.59680675,
+          "embeddedProps": true,
+          "sceneModel": "models/fnemotes/stoic_role2/stoic_role2_scene_adfa759fb752.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": -50.000000000000014,
+          "participantModel": "models/fnemotes/stoic_role2/stoic_role2_participant_adfa759fb752.vmdl",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": false,
+            "position": [
+              1.119004790120349e-05,
+              82.67716535432997,
+              0.0
+            ],
+            "yaw": -50.000000000000014,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 50.0
+          },
+          "assetId": "b5d666c88d7341232e2ab82bf912790b"
+        },
+        {
+          "id": "stoic_role3",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Ordinary_BassGuitar.0",
+          "offset": [
+            -43.30708341701628,
+            23.622053105547938,
+            0.0
+          ],
+          "yaw": 50.00000000000001,
+          "unplacedModel": "models/fnemotes/stoic_role3/stoic_role3_r14_4cd20ec13d91.vmdl",
+          "formationBaked": true,
+          "model": "models/fnemotes/stoic_role3/stoic_role3_scene_fadc0b96e23e.vmdl",
+          "sequence": "GroupStoicRole3",
+          "prop": "models/fnemotes/stoic_role3_prop/stoic_role3_prop_r14_1b46e44ea169.vmdl",
+          "afterSequence": "GroupStoicRole3Cycle",
+          "introSeconds": 0.96534014,
+          "cycleSeconds": 9.56799386,
+          "embeddedProps": true,
+          "sceneModel": "models/fnemotes/stoic_role3/stoic_role3_scene_fadc0b96e23e.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 50.00000000000001,
+          "participantModel": "models/fnemotes/stoic_role3/stoic_role3_participant_fadc0b96e23e.vmdl",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": false,
+            "position": [
+              -43.30708341701628,
+              23.622053105547938,
+              0.0
+            ],
+            "yaw": 50.00000000000001,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": -50.0
+          },
+          "assetId": "12ced04974b450e25307052ca2334d69"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "af8d290b2bfb669842d7bb7af92a968c"
+    },
+    {
+      "values": [
+        "Perfect Score",
+        false,
+        "PerfectScore",
+        7.8333,
+        "PerfectScoreCycle",
+        7.8333,
+        0.0,
+        0.0,
+        "PerfectScore_r14.wav",
+        7.834625,
+        0.7,
+        "models/fnemotes/perfect_score/perfect_score_r14_068d15b0b328.vmdl",
+        "models/fnemotes/perfect_score_prop/perfect_score_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "You're a Winner",
+        false,
+        "YouReAWinnerIntro",
+        13.5667,
+        "YouReAWinnerIntroCycle",
+        3.2,
+        0.0,
+        0.0,
+        "YouReAWinnerIntro_r14.wav",
+        19.2,
+        0.7,
+        "models/fnemotes/you_re_a_winner/you_re_a_winner_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "YouReAWinnerIntro_r14_intro.wav",
+        0.766666667
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Light It Up",
+        false,
+        "LightItUp",
+        5.2,
+        "LightItUpCycle",
+        11.3667,
+        0.0,
+        0.0,
+        null,
+        0.0,
+        0.7,
+        "models/fnemotes/light_it_up/light_it_up_r14_e6d97f3fbfc2.vmdl",
+        "models/fnemotes/light_it_up_prop/light_it_up_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Full Googly",
+        false,
+        "FullGoogly",
+        3.6333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "FullGoogly_r14.wav",
+        3.761271,
+        0.7,
+        "models/fnemotes/full_googly/full_googly_r14_c7b2eb0e5abf.vmdl",
+        "models/fnemotes/full_googly_prop/full_googly_prop_r14_52577f285637.vmdl",
+        false,
+        -90.0,
+        false,
+        "FullGoogly_r14_intro.wav",
+        0.0550625,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Without You",
+        false,
+        "WithoutYou",
+        0.5,
+        "WithoutYouCycle",
+        11.1,
+        0.0,
+        0.0,
+        "WithoutYou_r14.wav",
+        11.133417,
+        0.7,
+        "models/fnemotes/without_you/without_you_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "WithoutYou_r14_intro.wav",
+        0.5
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Sweet Shot",
+        false,
+        "SweetShot",
+        7.4,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "SweetShot_r14.wav",
+        14.733313,
+        0.7,
+        "models/fnemotes/sweet_shot/sweet_shot_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Dance LAROI",
+        false,
+        "TheDanceLaroi",
+        11.2333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "TheDanceLaroi_r14.wav",
+        11.294104,
+        0.7,
+        "models/fnemotes/the_dance_laroi/the_dance_laroi_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Check the Map",
+        false,
+        "CheckTheMap",
+        11.6,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "CheckTheMap_r14.wav",
+        11.566667,
+        0.7,
+        "models/fnemotes/check_the_map/check_the_map_r14_24c61a073cf0.vmdl",
+        "models/fnemotes/check_the_map_prop/check_the_map_prop_r14_1af0659b7faf.vmdl",
+        false,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Stay Afloat",
+        false,
+        "StayAfloat",
+        0.5333,
+        "StayAfloatCycle",
+        11.2667,
+        0.0,
+        0.0,
+        "StayAfloat_r14.wav",
+        11.294104,
+        0.7,
+        "models/fnemotes/stay_afloat/stay_afloat_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Drippin' Flavor",
+        false,
+        "DrippinFlavor",
+        13.2338,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "DrippinFlavor_r14.wav",
+        26.466687,
+        0.7,
+        "models/fnemotes/drippin_flavor/drippin_flavor_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "I'm a Mystery",
+        false,
+        "IMAMystery",
+        0.4,
+        "IMAMysteryCycle",
+        7.3,
+        0.0,
+        0.0,
+        "IMAMystery_r14.wav",
+        29.333354,
+        0.7,
+        "models/fnemotes/i_m_a_mystery/i_m_a_mystery_r14.vmdl",
+        "models/fnemotes/i_m_a_mystery_prop/i_m_a_mystery_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "IMAMystery_r14_intro.wav",
+        0.4,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Chess Master",
+        false,
+        "ChessMasterIntro",
+        1.7667,
+        "ChessMasterIntroCycle",
+        7.5333,
+        0.0,
+        0.0,
+        "ChessMasterIntro_Foley_r14.wav",
+        7.533333,
+        0.7,
+        "models/fnemotes/chess_master_group_leader/chess_master_group_leader_r14_9145b2b6a468.vmdl",
+        "models/fnemotes/chess_master_group_leader_prop/chess_master_group_leader_prop_r14_b2eac856f132.vmdl",
+        false,
+        -90.0,
+        false,
+        "ChessMasterIntro_Foley_r14_intro.wav",
+        1.766666667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "chess_master_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_Checkmate_Sync_Follower.0",
+          "offset": [
+            33.85826771653512,
+            -4.582591049401204e-06,
+            0.0
+          ],
+          "yaw": 180.0,
+          "facing": "host_relative",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": true,
+            "position": [
+              33.85826771653512,
+              -4.582591049401204e-06,
+              0.0
+            ],
+            "yaw": 180.0,
+            "leaderFacingUE": 180.0,
+            "followerFacingUE": 0.0
+          },
+          "model": "models/fnemotes/chess_master_role1/chess_master_role1_scene_2ea298cd8139.vmdl",
+          "sequence": "GroupChessMasterRole1",
+          "prop": null,
+          "afterSequence": "GroupChessMasterRole1Cycle",
+          "introSeconds": 1.7666667,
+          "cycleSeconds": 7.533333300000001,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/chess_master_role1/chess_master_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/chess_master_role1/chess_master_role1_scene_2ea298cd8139.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 180.0,
+          "participantModel": "models/fnemotes/chess_master_role1/chess_master_role1_participant_2ea298cd8139.vmdl",
+          "assetId": "a0b53247162cf41dfbafc8c9dc433325"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "7e61ff3102095b4c85f38e2da7af2f26"
+    },
+    {
+      "values": [
+        "Bim Bam Boom",
+        false,
+        "BimBamBoom",
+        7.7667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "BimBamBoom_r14.wav",
+        15.533333,
+        0.7,
+        "models/fnemotes/bim_bam_boom/bim_bam_boom_r14.vmdl",
+        "models/fnemotes/bim_bam_boom_effects/bim_bam_boom_effects_r14_43663b92a5ab.vmdl",
+        false,
+        -90.0,
+        false,
+        null,
+        0.0,
+        true,
+        0.0,
+        0.0,
+        59.05511811
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "propSyncTimeline": true,
+      "roles": []
+    },
+    {
+      "values": [
+        "The Rick Dance",
+        false,
+        "TheRickDance",
+        9.7,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "TheRickDance_r14.wav",
+        19.400021,
+        0.7,
+        "models/fnemotes/the_rick_dance/the_rick_dance_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "My World",
+        false,
+        "MyWorld",
+        9.6333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "MyWorld_r14.wav",
+        19.266667,
+        0.7,
+        "models/fnemotes/my_world/my_world_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": [
+        {
+          "id": "my_world_role1",
+          "source": "/BRCosmetics/Athena/Items/Cosmetics/Dances/EID_TwistWasp_Follower.0",
+          "offset": [
+            9.591469629602993e-06,
+            70.86614173228283,
+            0.0
+          ],
+          "yaw": 4.576567491109856e-21,
+          "facing": "host_relative",
+          "calibration": {
+            "sourceAnatomicalBasis": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999868,
+                0.0
+              ],
+              [
+                0.9999999999999867,
+                -1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "targetAnatomicalBasis": [
+              [
+                0.9999999999999908,
+                1.353462936621755e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217555e-07,
+                0.9999999999999909,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "meshToActor": [
+              [
+                1.6289022105404523e-07,
+                0.9999999999999867,
+                0.0
+              ],
+              [
+                -0.9999999999999868,
+                1.6289022105404526e-07,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "actorToTarget": [
+              [
+                0.9999999999999907,
+                -1.3534629366217555e-07,
+                0.0
+              ],
+              [
+                -1.3534629366217553e-07,
+                -0.999999999999991,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "method": "anatomical_actor_scene_v3",
+            "paired": true,
+            "position": [
+              9.591469629602993e-06,
+              70.86614173228283,
+              0.0
+            ],
+            "yaw": 4.576567491109856e-21,
+            "leaderFacingUE": 0.0,
+            "followerFacingUE": 0.0
+          },
+          "model": "models/fnemotes/my_world_role1/my_world_role1_scene_a0b5da63eefa.vmdl",
+          "sequence": "GroupMyWorldRole1",
+          "prop": null,
+          "afterSequence": null,
+          "introSeconds": 9.633333,
+          "cycleSeconds": 9.633333,
+          "embeddedProps": false,
+          "unplacedModel": "models/fnemotes/my_world_role1/my_world_role1_r14.vmdl",
+          "formationBaked": true,
+          "sceneModel": "models/fnemotes/my_world_role1/my_world_role1_scene_a0b5da63eefa.vmdl",
+          "orientationSource": "shared_scene_bones_v1",
+          "formationSource": "original_model_local_slots",
+          "leaderFramePolicy": "shared_host_driver",
+          "authoredRelativeYaw": 4.576567491109856e-21,
+          "participantModel": "models/fnemotes/my_world_role1/my_world_role1_participant_a0b5da63eefa.vmdl",
+          "assetId": "94bd5370200dcbfca1ddb9cb4a97341e"
+        }
+      ],
+      "groupMethod": "shared_scene_bones_v1",
+      "groupId": "8756064cac9a9ad685699284a29cd945"
+    },
+    {
+      "values": [
+        "Hit It",
+        false,
+        "HitIt",
+        0.8314,
+        "HitItCycle",
+        11.9686,
+        0.0,
+        0.0,
+        "HitIt_r14.wav",
+        12.0,
+        0.7,
+        "models/fnemotes/hit_it/hit_it_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        "HitIt_r14_intro.wav",
+        0.78525
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Pull Up",
+        false,
+        "PullUp",
+        10.6667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "PullUp_r14.wav",
+        10.666667,
+        0.7,
+        "models/fnemotes/pull_up/pull_up_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Savage",
+        false,
+        "Savage",
+        11.4,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "Savage_r14.wav",
+        22.799875,
+        0.7,
+        "models/fnemotes/savage/savage_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "It's Dynamite!",
+        false,
+        "ItSDynamite",
+        8.4333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "ItSDynamite_r14.wav",
+        8.433333,
+        0.7,
+        "models/fnemotes/it_s_dynamite/it_s_dynamite_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "I'm Diamond",
+        false,
+        "IMDiamond",
+        8.4333,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "IMDiamond_r14.wav",
+        8.433333,
+        0.7,
+        "models/fnemotes/i_m_diamond/i_m_diamond_r14.vmdl",
+        null,
+        false,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 7,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Waddle Away",
+        false,
+        "WaddleAway",
+        9.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "WaddleAway_r14.wav",
+        18.0,
+        0.7,
+        "models/fnemotes/waddle_away/waddle_away_r14.vmdl",
+        null,
+        true,
+        -90.0,
+        false,
+        null,
+        0.0
+      ],
+      "rarity": 2,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Unicycle",
+        false,
+        "Unicycle",
+        3.0,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "UnicycleIntro_r14.wav",
+        12.0,
+        0.7,
+        "models/fnemotes/unicycle/unicycle_r14_42ca35a66992.vmdl",
+        "models/fnemotes/unicycle_prop/unicycle_prop_r14_25bc1eb09d87.vmdl",
+        true,
+        -90.0,
+        false,
+        null,
+        0.0,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 3,
+      "vehicle": false,
+      "roles": []
+    },
+    {
+      "values": [
+        "Phone It In",
+        false,
+        "PhoneItIn",
+        7.3667,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        "PhoneItIn_r14.wav",
+        14.734,
+        0.7,
+        "models/fnemotes/phone_it_in/phone_it_in_r14_63153e3f666b.vmdl",
+        "models/fnemotes/phone_it_in_prop/phone_it_in_prop_r14.vmdl",
+        false,
+        -90.0,
+        false,
+        "PhoneItIn_r14_intro.wav",
+        1.099291667,
+        false,
+        0.0,
+        0.0,
+        0.0,
+        true
+      ],
+      "rarity": 4,
+      "vehicle": false,
+      "roles": []
+    }
+  ]
+}
